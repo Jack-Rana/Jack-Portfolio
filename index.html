@@ -1,0 +1,1448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#ffffff" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<link rel="manifest" href="manifest.json" />
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
+<link rel="apple-touch-icon" href="icons/icon-192.png" />
+<title>Jack Bahadur Rana | Asst. Manager – HR &amp; Admin | Payroll, Statutory Compliance &amp; Workforce Management</title>
+<meta name="description" content="Jack Bahadur Rana — Asst. Manager – HR &amp; Admin with 5 years of manufacturing and supply chain experience across end-to-end payroll (300+ employees), zero-non-compliance statutory audits, HRONE HRMS, new plant set-up, and casual labour management." />
+<style>
+:root{
+  --bg:#ffffff;
+  --surface:#f8fafc;
+  --surface-alt:#f1f5f9;
+  --card:#ffffff;
+  --ink:#0f172a;
+  --ink-2:#334155;
+  --muted:#475569;
+  --subtle:#64748b;
+  --navy:#0b192e;
+  --blue:#2563eb;
+  --indigo:#4f46e5;
+  --cyan:#0891b2;
+  --emerald:#059669;
+  --amber:#d97706;
+  --violet:#7c3aed;
+  --line:#e2e8f0;
+  --line-strong:#cbd5e1;
+  --shadow-sm:0 4px 16px -4px rgba(15,23,42,.06);
+  --shadow-md:0 14px 34px -12px rgba(15,23,42,.10);
+  --shadow-accent:0 14px 32px -10px rgba(37,99,235,.26);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:Inter,"Segoe UI",-apple-system,BlinkMacSystemFont,Arial,sans-serif;
+  line-height:1.6;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+a,button{touch-action:manipulation;-webkit-tap-highlight-color:rgba(37,99,235,.12)}
+.wrap{width:min(1180px,92%);margin:auto;position:relative;z-index:2}
+
+/* Light Mouse-Follow Glow Layer (Subtle, Non-Distracting) */
+.cursor-glow{
+  position:fixed;
+  top:0;left:0;
+  width:420px;height:420px;
+  margin-left:-210px;margin-top:-210px;
+  border-radius:50%;
+  pointer-events:none;
+  z-index:1;
+  opacity:0;
+  background:radial-gradient(circle,rgba(37,99,235,.08) 0%,rgba(8,145,178,.05) 36%,rgba(79,70,229,.02) 60%,transparent 74%);
+  transition:opacity .45s ease;
+  will-change:transform,opacity;
+}
+.cursor-dot{
+  position:fixed;
+  top:0;left:0;
+  width:22px;height:22px;
+  margin-left:-11px;margin-top:-11px;
+  border-radius:50%;
+  border:1px solid rgba(37,99,235,.22);
+  background:rgba(56,189,248,.06);
+  pointer-events:none;
+  z-index:35;
+  opacity:0;
+  transition:opacity .35s ease,width .2s ease,height .2s ease,margin .2s ease,border-color .2s ease;
+  will-change:transform,opacity;
+}
+.cursor-dot.interactive{
+  width:34px;height:34px;
+  margin-left:-17px;margin-top:-17px;
+  border-color:rgba(37,99,235,.38);
+  background:rgba(37,99,235,.07);
+}
+@media(hover:none),(pointer:coarse){
+  .cursor-glow,.cursor-dot{display:none!important}
+}
+
+/* Progress bar */
+.progress{
+  position:fixed;top:0;left:0;height:3px;width:0;z-index:40;
+  background:linear-gradient(90deg,var(--blue),var(--cyan),var(--indigo));
+}
+
+/* Header / Navigation */
+.topbar{
+  position:fixed;top:0;left:0;right:0;z-index:30;
+  padding-top:env(safe-area-inset-top,0px);
+  background:rgba(255,255,255,.90);
+  backdrop-filter:blur(16px);
+  -webkit-backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--line);
+}
+.nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-weight:800;letter-spacing:.06em;font-size:15px;color:var(--ink);line-height:1.2}
+.brand .dot{color:var(--blue)}
+.brand small{
+  display:block;color:var(--subtle);font-size:9.5px;
+  letter-spacing:.17em;font-weight:600;margin-top:2px;
+}
+.navlinks{display:flex;align-items:center;gap:22px;font-size:13.5px;font-weight:500;color:var(--ink-2)}
+.navlinks a{position:relative;padding:6px 0;transition:color .2s}
+.navlinks a:hover,.navlinks a.active{color:var(--blue)}
+.navlinks a.active::after{
+  content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;border-radius:99px;
+  background:linear-gradient(90deg,var(--blue),var(--cyan));
+}
+.menu{
+  display:none;min-width:44px;min-height:44px;align-items:center;justify-content:center;
+  background:#fff;border:1px solid var(--line-strong);border-radius:10px;
+  color:var(--ink);padding:8px 11px;line-height:1;
+}
+.menu:hover{border-color:var(--blue);color:var(--blue)}
+
+/* Hero */
+.hero{
+  min-height:100vh;display:flex;align-items:center;padding:116px 0 78px;
+  position:relative;isolation:isolate;overflow:hidden;
+  background:linear-gradient(180deg,#ffffff 0%,#f8fbff 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+  background-image:
+    linear-gradient(to right,rgba(15,23,42,.028) 1px,transparent 1px),
+    linear-gradient(to bottom,rgba(15,23,42,.028) 1px,transparent 1px);
+  background-size:64px 64px;
+  mask-image:radial-gradient(circle at 60% 40%,#000 35%,transparent 85%);
+}
+/* Gentle floating ambient glow orbs */
+.ambient-orb{
+  position:absolute;border-radius:50%;pointer-events:none;z-index:0;
+  filter:blur(52px);will-change:transform,opacity;
+}
+.orb-1{
+  width:480px;height:480px;top:-90px;right:-60px;
+  background:radial-gradient(circle,rgba(37,99,235,.14),rgba(8,145,178,.08) 55%,transparent 75%);
+  animation:floatGlowA 14s ease-in-out infinite alternate;
+}
+.orb-2{
+  width:380px;height:380px;bottom:-80px;left:-60px;
+  background:radial-gradient(circle,rgba(79,70,229,.10),rgba(14,165,233,.06) 55%,transparent 75%);
+  animation:floatGlowB 17s ease-in-out infinite alternate;
+}
+@keyframes floatGlowA{
+  0%{transform:translate3d(0,0,0) scale(1);opacity:.75}
+  100%{transform:translate3d(-32px,26px,0) scale(1.08);opacity:.95}
+}
+@keyframes floatGlowB{
+  0%{transform:translate3d(0,0,0) scale(1);opacity:.65}
+  100%{transform:translate3d(28px,-22px,0) scale(1.06);opacity:.9}
+}
+
+.hero-grid{
+  display:grid;grid-template-columns:1.12fr .88fr;gap:42px;align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;
+  font-size:11.5px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;
+  color:var(--blue);
+}
+.eyebrow::before{
+  content:"";width:26px;height:2px;border-radius:99px;
+  background:linear-gradient(90deg,var(--blue),var(--cyan));
+}
+.status-pill{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:6px 13px;border-radius:999px;
+  background:#ecfdf5;border:1px solid #a7f3d0;
+  color:#065f46;font-size:12px;font-weight:600;margin-bottom:18px;
+  animation:softPillGlow 4.5s ease-in-out infinite;
+}
+@keyframes softPillGlow{
+  0%,100%{box-shadow:0 0 0 0 rgba(5,150,105,.08)}
+  50%{box-shadow:0 0 18px 2px rgba(5,150,105,.16)}
+}
+.status-dot{
+  width:8px;height:8px;border-radius:50%;background:var(--emerald);
+  box-shadow:0 0 0 4px rgba(5,150,105,.18);
+  animation:pulse 2.4s ease-in-out infinite;
+}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.18);opacity:.75}}
+.hero h1{
+  font-size:clamp(42px,5.4vw,72px);line-height:1.04;letter-spacing:-.045em;
+  margin:14px 0 20px;color:var(--ink);font-weight:800;
+}
+.hero h1 .grad{
+  background:linear-gradient(100deg,var(--blue) 0%,var(--indigo) 45%,var(--cyan) 90%,var(--blue) 100%);
+  background-size:200% auto;
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  animation:gradShift 9s ease-in-out infinite;
+}
+@keyframes gradShift{
+  0%,100%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+}
+.hero-lead{
+  color:var(--ink-2);font-size:17px;max-width:610px;margin:0;
+}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  padding:13px 20px;border-radius:999px;
+  border:1px solid var(--line-strong);background:#fff;color:var(--ink);
+  font-size:13.5px;font-weight:650;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease,background .22s ease;
+}
+.btn:hover{transform:translateY(-2px);border-color:var(--blue);box-shadow:var(--shadow-sm)}
+.btn.primary{
+  border:0;color:#fff;
+  background:linear-gradient(105deg,var(--blue),var(--indigo));
+  box-shadow:var(--shadow-accent);
+  animation:ctaGlow 4.5s ease-in-out infinite;
+}
+@keyframes ctaGlow{
+  0%,100%{box-shadow:0 12px 28px -10px rgba(37,99,235,.32)}
+  50%{box-shadow:0 16px 36px -8px rgba(37,99,235,.46),0 0 18px rgba(8,145,178,.18)}
+}
+.btn.primary:hover{box-shadow:0 18px 38px -10px rgba(37,99,235,.48)}
+.hero-meta{
+  display:flex;flex-wrap:wrap;gap:18px;margin-top:32px;padding-top:22px;
+  border-top:1px solid var(--line);font-size:13px;color:var(--muted);
+}
+.hero-meta span{display:inline-flex;align-items:center;gap:7px}
+.hero-meta strong{color:var(--ink);font-weight:650}
+
+/* Interactive subtle sheen on cards */
+.glow-surface{
+  position:relative;
+  overflow:hidden;
+}
+.glow-surface::after{
+  content:"";
+  position:absolute;inset:0;pointer-events:none;border-radius:inherit;
+  opacity:0;
+  background:radial-gradient(280px circle at var(--mx,50%) var(--my,50%),rgba(37,99,235,.06),rgba(8,145,178,.03) 45%,transparent 75%);
+  transition:opacity .3s ease;
+}
+.glow-surface:hover::after{opacity:1}
+
+/* Hero Executive Snapshot Card */
+.hero-card{
+  background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;
+  box-shadow:0 24px 60px -24px rgba(15,23,42,.14),0 0 0 1px rgba(255,255,255,.9) inset;
+  position:relative;overflow:hidden;
+  animation:cardRise .8s ease-out both;
+}
+@keyframes cardRise{
+  from{opacity:0;transform:translateY(16px)}
+  to{opacity:1;transform:none}
+}
+.hero-card::before{
+  content:"";position:absolute;top:0;left:0;right:0;height:4px;
+  background:linear-gradient(90deg,var(--blue),var(--cyan),var(--indigo),var(--blue));
+  background-size:200% 100%;
+  animation:barShimmer 8s linear infinite;
+}
+@keyframes barShimmer{
+  0%{background-position:0% 0}
+  100%{background-position:200% 0}
+}
+.hc-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:20px}
+.hc-kicker{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--subtle)}
+.hc-role{font-size:19px;font-weight:750;color:var(--ink);margin:4px 0 2px;letter-spacing:-.02em}
+.hc-org{font-size:13.5px;font-weight:600;color:var(--blue)}
+.hc-badge{
+  flex-shrink:0;padding:5px 10px;border-radius:999px;font-size:11px;font-weight:700;
+  background:#eff6ff;color:#1d4ed8;border:1px solid #bfdbfe;
+}
+.hc-stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}
+.hc-metric{
+  padding:15px 16px;border-radius:16px;background:var(--surface);border:1px solid var(--line);
+  transition:border-color .25s,transform .25s;
+}
+.hc-metric:hover{border-color:#93c5fd;transform:translateY(-2px)}
+.hc-metric b{
+  display:block;font-size:26px;line-height:1.1;letter-spacing:-.03em;font-variant-numeric:tabular-nums;
+  color:var(--ink);
+}
+.hc-metric.accent-blue b{color:var(--blue)}
+.hc-metric.accent-indigo b{color:var(--indigo)}
+.hc-metric.accent-emerald b{color:var(--emerald)}
+.hc-metric.accent-cyan b{color:var(--cyan)}
+.hc-metric span{display:block;font-size:12px;color:var(--muted);margin-top:4px;font-weight:500}
+.hc-list{
+  margin:0;padding:16px 0 0;list-style:none;border-top:1px solid var(--line);
+  display:grid;gap:9px;font-size:13px;color:var(--ink-2);
+}
+.hc-list li{display:flex;align-items:flex-start;gap:9px}
+.hc-list svg{flex-shrink:0;margin-top:3px;color:var(--emerald)}
+.hc-chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:18px}
+.hc-chip{
+  font-size:11.5px;font-weight:600;padding:5px 10px;border-radius:999px;
+  background:var(--surface-alt);color:var(--ink-2);border:1px solid var(--line);
+}
+
+/* Sections */
+section{padding:92px 0;position:relative;scroll-margin-top:76px}
+.band-surface{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-head{margin-bottom:44px}
+.section-head h2{
+  font-size:clamp(30px,3.8vw,46px);letter-spacing:-.035em;line-height:1.12;
+  margin:12px 0 14px;color:var(--ink);font-weight:800;
+}
+.section-head p{max-width:740px;color:var(--muted);font-size:16px;margin:0}
+
+/* About Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stat{
+  border:1px solid var(--line);border-radius:18px;background:#fff;
+  padding:24px 22px;box-shadow:var(--shadow-sm);
+  transition:transform .28s,border-color .28s,box-shadow .28s;
+}
+.stat:hover{transform:translateY(-4px);border-color:#93c5fd;box-shadow:var(--shadow-md)}
+.stat b{
+  display:block;font-size:34px;line-height:1.1;letter-spacing:-.04em;
+  font-variant-numeric:tabular-nums;
+  background:linear-gradient(95deg,var(--blue),var(--cyan));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.stat span{display:block;color:var(--ink-2);font-size:13.5px;font-weight:600;margin-top:8px}
+.stat small{display:block;color:var(--subtle);font-size:12px;margin-top:3px}
+.summary-strip{
+  margin-top:20px;padding:18px 22px;border-radius:16px;background:#fff;border:1px solid var(--line);
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;
+  font-size:13.5px;color:var(--ink-2);
+}
+.summary-badges{display:flex;flex-wrap:wrap;gap:8px}
+.pill-tag{
+  display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:999px;
+  font-size:12px;font-weight:600;background:#eff6ff;color:#1e40af;border:1px solid #dbeafe;
+}
+.pill-tag.green{background:#ecfdf5;color:#065f46;border-color:#a7f3d0}
+.pill-tag.cyan{background:#ecfeff;color:#155e75;border-color:#a5f3fc}
+
+/* Competency Cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{
+  border:1px solid var(--line);border-radius:20px;background:#fff;
+  padding:26px;box-shadow:var(--shadow-sm);
+  transition:transform .28s,border-color .28s,box-shadow .28s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);border-color:#93c5fd;box-shadow:var(--shadow-md)}
+.icon-box{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  margin-bottom:18px;flex-shrink:0;transition:transform .28s ease;
+}
+.card:hover .icon-box{transform:scale(1.06)}
+.icon-blue{background:#eff6ff;color:var(--blue);border:1px solid #dbeafe}
+.icon-emerald{background:#ecfdf5;color:var(--emerald);border:1px solid #a7f3d0}
+.icon-indigo{background:#eef2ff;color:var(--indigo);border:1px solid #c7d2fe}
+.icon-cyan{background:#ecfeff;color:var(--cyan);border:1px solid #a5f3fc}
+.icon-amber{background:#fffbeb;color:var(--amber);border:1px solid #fde68a}
+.icon-violet{background:#f5f3ff;color:var(--violet);border:1px solid #ddd6fe}
+.card h3{margin:0 0 10px;font-size:18.5px;color:var(--ink);letter-spacing:-.02em}
+.card p{color:var(--muted);font-size:14px;margin:0 0 16px}
+.tag-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.mini-tag{
+  font-size:11.5px;font-weight:550;padding:4px 9px;border-radius:7px;
+  background:var(--surface);color:var(--ink-2);border:1px solid var(--line);
+}
+
+/* Executive Edge Spotlight */
+.edge-panel{
+  border-radius:28px;padding:48px 40px;position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#09172b 0%,#0f2544 55%,#132042 100%);
+  color:#f8fafc;box-shadow:0 24px 60px -24px rgba(11,25,46,.45);
+}
+.edge-panel::before{
+  content:"";position:absolute;inset:-40%;pointer-events:none;
+  background:
+    radial-gradient(circle at 75% 30%,rgba(56,189,248,.16),transparent 42%),
+    radial-gradient(circle at 25% 75%,rgba(99,102,241,.22),transparent 46%);
+  animation:edgeDrift 15s ease-in-out infinite alternate;
+}
+@keyframes edgeDrift{
+  0%{transform:translate3d(0,0,0) scale(1)}
+  100%{transform:translate3d(24px,-18px,0) scale(1.06)}
+}
+.edge-panel > *{position:relative;z-index:1}
+.edge-panel .eyebrow{color:#7dd3fc}
+.edge-panel .eyebrow::before{background:linear-gradient(90deg,#38bdf8,#818cf8)}
+.edge-panel h2{
+  text-align:center;font-size:clamp(28px,3.8vw,44px);letter-spacing:-.035em;
+  margin:10px 0 0;color:#ffffff;font-weight:800;
+}
+.edge-panel h2 span{display:block;color:#7dd3fc}
+.edge-panel .intro{
+  text-align:center;color:#cbd5e1;max-width:780px;margin:18px auto 38px;font-size:15.5px;
+}
+.edge-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.edge-card{
+  padding:22px 19px;border-radius:16px;
+  border:1px solid rgba(255,255,255,.16);
+  background:rgba(255,255,255,.07);
+  backdrop-filter:blur(10px);
+  transition:transform .25s ease,border-color .25s ease,background .25s ease;
+}
+.edge-card:hover{
+  transform:translateY(-3px);
+  border-color:rgba(125,211,252,.45);
+  background:rgba(255,255,255,.10);
+}
+.edge-card h3{font-size:16px;margin:0 0 10px;color:#ffffff}
+.edge-card p{font-size:13.5px;color:#cbd5e1;margin:0;line-height:1.55}
+
+/* Experience Timeline */
+.timeline{position:relative;padding-left:34px;border-left:2px solid #cbd5e1;display:grid;gap:26px}
+.exp-card{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:22px;
+  padding:28px;box-shadow:var(--shadow-sm);
+  transition:border-color .25s,box-shadow .25s;
+}
+.exp-card:hover{border-color:#93c5fd;box-shadow:var(--shadow-md)}
+.exp-card::before{
+  content:"";position:absolute;left:-43px;top:30px;width:14px;height:14px;border-radius:50%;
+  background:linear-gradient(135deg,var(--blue),var(--cyan));
+  border:3px solid #fff;box-shadow:0 0 0 3px rgba(37,99,235,.2);
+}
+.exp-card.current::before{
+  background:var(--emerald);box-shadow:0 0 0 4px rgba(5,150,105,.22);
+}
+.exp-head{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:14px}
+.exp-org{font-size:12px;font-weight:750;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+.exp-card.current .exp-org{color:var(--emerald)}
+.exp-title{font-size:22px;font-weight:800;margin:4px 0 2px;color:var(--ink);letter-spacing:-.025em}
+.exp-sub{font-size:14px;color:var(--muted);font-weight:550}
+.exp-time{
+  display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;
+  font-size:12px;font-weight:700;background:var(--surface);color:var(--ink-2);border:1px solid var(--line);
+}
+.exp-time.live{background:#ecfdf5;color:#065f46;border-color:#a7f3d0}
+.role-ladder{
+  display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 18px;padding:12px 14px;
+  border-radius:14px;background:var(--surface);border:1px solid var(--line);
+}
+.role-step{font-size:12.5px;color:var(--ink-2);font-weight:600}
+.role-step span{color:var(--subtle);font-weight:500}
+.exp-list{margin:12px 0 0;padding-left:18px;color:var(--ink-2);font-size:14.2px}
+.exp-list li{margin:7px 0}
+.exp-list strong{color:var(--ink)}
+.exp-pillars{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:16px;
+}
+.pillar{
+  padding:16px;border-radius:14px;background:var(--surface);border:1px solid var(--line);
+}
+.pillar h4{margin:0 0 6px;font-size:14px;color:var(--ink);display:flex;align-items:center;gap:7px}
+.pillar p{margin:0;font-size:13.2px;color:var(--muted);line-height:1.55}
+
+/* Initiatives / Projects */
+.projects-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.project-card{
+  border:1px solid var(--line);border-radius:20px;background:#fff;padding:26px;
+  box-shadow:var(--shadow-sm);display:flex;flex-direction:column;
+  transition:transform .28s,border-color .28s,box-shadow .28s;
+}
+.project-card:hover{transform:translateY(-4px);border-color:#93c5fd;box-shadow:var(--shadow-md)}
+.project-meta{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px;
+}
+.project-type{
+  font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--indigo);background:#eef2ff;border:1px solid #c7d2fe;padding:4px 10px;border-radius:999px;
+}
+.project-date{font-size:12px;color:var(--subtle);font-weight:600}
+.project-card h3{margin:0 0 8px;font-size:19px;color:var(--ink);letter-spacing:-.02em}
+.project-card p{margin:0 0 16px;font-size:14px;color:var(--muted)}
+
+/* Skills, Education & Languages */
+.skill-groups{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.skill-group{
+  background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:var(--shadow-sm);
+  transition:border-color .25s,box-shadow .25s;
+}
+.skill-group:hover{border-color:#93c5fd;box-shadow:var(--shadow-md)}
+.skill-group h3{
+  margin:0 0 14px;font-size:16px;color:var(--ink);display:flex;align-items:center;gap:10px;
+}
+.dot-badge{width:10px;height:10px;border-radius:50%;display:inline-block}
+.tools{display:flex;flex-wrap:wrap;gap:8px}
+.tool{
+  border:1px solid var(--line);background:var(--surface);border-radius:999px;
+  padding:8px 14px;color:var(--ink-2);font-size:13px;font-weight:550;
+  transition:border-color .2s,background .2s,transform .2s,color .2s;
+}
+.tool:hover{border-color:var(--blue);background:#eff6ff;color:#1d4ed8;transform:translateY(-2px)}
+
+.foundation-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+.edu-card{
+  background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:var(--shadow-sm);
+  transition:transform .25s,border-color .25s,box-shadow .25s;
+}
+.edu-card:hover{transform:translateY(-3px);border-color:#93c5fd;box-shadow:var(--shadow-md)}
+.edu-year{font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+.edu-card h3{margin:8px 0 6px;font-size:18px;color:var(--ink)}
+.edu-card p{margin:0;font-size:14px;color:var(--muted)}
+.gpa-badge{
+  display:inline-block;margin-top:12px;padding:4px 10px;border-radius:999px;
+  font-size:12px;font-weight:700;background:#eff6ff;color:#1d4ed8;border:1px solid #dbeafe;
+}
+
+.lang-panel{
+  margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;
+  box-shadow:var(--shadow-sm);
+}
+.lang-panel h3{margin:0 0 16px;font-size:17px;color:var(--ink)}
+.lang-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.lang-item{padding:14px 16px;border-radius:14px;background:var(--surface);border:1px solid var(--line)}
+.lang-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:8px}
+.lang-top strong{font-size:14.5px;color:var(--ink)}
+.lang-top span{font-size:12px;font-weight:600;color:var(--blue)}
+.lang-bar{height:6px;border-radius:99px;background:#e2e8f0;overflow:hidden}
+.lang-fill{
+  height:100%;border-radius:99px;
+  background:linear-gradient(90deg,var(--blue),var(--cyan));
+  transform-origin:left;transform:scaleX(0);
+  transition:transform .9s cubic-bezier(.22,1,.36,1);
+}
+.reveal.visible .lang-fill{transform:scaleX(1)}
+
+/* Contact */
+.contact-box{
+  border:1px solid var(--line);border-radius:28px;padding:44px;
+  background:
+    radial-gradient(ellipse at 90% 10%,rgba(37,99,235,.08),transparent 55%),
+    radial-gradient(ellipse at 10% 90%,rgba(8,145,178,.07),transparent 50%),
+    #ffffff;
+  box-shadow:var(--shadow-md);
+  display:flex;align-items:center;justify-content:space-between;gap:28px;
+}
+.contact-box h2{font-size:clamp(28px,3.8vw,44px);margin:10px 0 12px;letter-spacing:-.035em;line-height:1.1}
+.contact-box h2 span{
+  background:linear-gradient(95deg,var(--blue),var(--indigo));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.contact-box p{color:var(--muted);max-width:560px;margin:0 0 16px}
+.contact-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.pro-tag{
+  display:inline-flex;align-items:center;gap:7px;
+  padding:5px 12px;border-radius:999px;
+  font-size:12px;font-weight:650;
+  background:#eff6ff;color:#1d4ed8;border:1px solid #bfdbfe;
+}
+.pro-tag.emerald{background:#ecfdf5;color:#065f46;border-color:#a7f3d0}
+.pro-tag.slate{background:var(--surface);color:var(--ink-2);border-color:var(--line)}
+.pro-dot{width:7px;height:7px;border-radius:50%;background:var(--emerald)}
+.contact-details{display:flex;flex-wrap:wrap;gap:14px 24px;font-size:14px;color:var(--ink-2)}
+.contact-details a{color:var(--blue);font-weight:600;display:inline-flex;align-items:center;gap:5px}
+.contact-details a:hover{text-decoration:underline}
+.contact-actions{
+  display:grid;grid-template-columns:repeat(2,max-content);gap:11px;flex-shrink:0;
+}
+.btn.call-btn{
+  border-color:#a7f3d0;background:#ecfdf5;color:#065f46;
+}
+.btn.call-btn:hover{border-color:var(--emerald);background:#d1fae5;box-shadow:0 10px 24px -10px rgba(5,150,105,.28)}
+.call-icon{
+  width:24px;height:24px;border-radius:999px;display:grid;place-items:center;
+  background:var(--emerald);color:#fff;flex-shrink:0;
+}
+.call-tag{
+  font-size:10.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;
+  padding:2px 7px;border-radius:999px;background:#ffffff;color:#065f46;border:1px solid #a7f3d0;
+}
+.copy-feedback{
+  display:inline-block;margin-top:10px;font-size:12.5px;font-weight:650;color:var(--emerald);min-height:18px;
+}
+
+/* Footer */
+.footer{
+  padding:28px 84px 28px 0;
+  color:var(--subtle);font-size:13px;border-top:1px solid var(--line);background:var(--surface);
+}
+.footer-inner{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+
+/* Reveal & Back to top */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .65s ease,transform .65s ease}
+.reveal.visible{opacity:1;transform:none}
+.backtop{
+  position:fixed;right:calc(20px + env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:25;
+  border:1px solid var(--line-strong);background:#fff;color:var(--ink);
+  border-radius:50%;width:44px;height:44px;display:grid;place-items:center;
+  box-shadow:var(--shadow-md);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s,border-color .2s;
+}
+.backtop:hover{border-color:var(--blue);color:var(--blue);transform:translateY(-2px)}
+.backtop.show{opacity:1;pointer-events:auto}
+
+@media(hover:none),(pointer:coarse){
+  .btn:hover,.stat:hover,.card:hover,.project-card:hover,.edu-card:hover,.hc-metric:hover,.edge-card:hover,.tool:hover{
+    transform:none;
+  }
+  .btn:active,.tool:active{transform:scale(.98)}
+  .glow-surface:hover::after{opacity:0}
+}
+
+@media(max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .stats,.edge-grid,.lang-grid{grid-template-columns:repeat(2,1fr)}
+  .cards,.foundation-grid{grid-template-columns:repeat(2,1fr)}
+  .contact-box{flex-direction:column;align-items:flex-start}
+}
+@media(max-width:720px){
+  .navlinks{
+    display:none;position:absolute;top:calc(74px + env(safe-area-inset-top,0px));left:0;right:0;padding:14px 5% 18px;
+    background:#ffffff;flex-direction:column;align-items:stretch;gap:4px;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow-md);
+  }
+  .navlinks a{width:100%;padding:11px 6px;font-size:15px;border-radius:10px}
+  .navlinks.open{display:flex}
+  .menu{display:inline-flex}
+  .hero{min-height:auto;padding:106px 0 60px}
+  .hero-actions .btn{min-height:46px}
+  section{padding:68px 0}
+  .stats,.cards,.edge-grid,.projects-grid,.skill-groups,.foundation-grid,.lang-grid,.exp-pillars{
+    grid-template-columns:1fr;
+  }
+  .edge-panel{padding:30px 20px}
+  .contact-box{padding:28px 22px}
+  .contact-actions{width:100%;grid-template-columns:1fr}
+  .contact-actions .btn{width:100%;min-height:46px}
+  .timeline{padding-left:24px}
+  .exp-card{padding:22px 18px}
+  .exp-card::before{left:-33px}
+  .footer{padding:26px 0 calc(78px + env(safe-area-inset-bottom,0px))}
+}
+@media(max-width:480px){
+  .hero{padding:98px 0 52px}
+  .status-pill{font-size:11.5px;padding:6px 11px;max-width:100%}
+  .hero h1{font-size:clamp(36px,10.5vw,48px);margin:12px 0 16px}
+  .hero-lead{font-size:15.5px}
+  .hero-actions{flex-direction:column;align-items:stretch}
+  .hero-card{padding:20px;border-radius:20px}
+  .hc-top{flex-wrap:wrap;gap:8px}
+  .hc-metric{padding:13px}
+  .hc-metric b{font-size:22px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+  .lang-fill{transform:scaleX(1)}
+  .cursor-glow,.cursor-dot{display:none!important}
+}
+</style>
+</head>
+<body>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="brand" href="#home">
+      JACK RANA<span class="dot">.</span>
+      <small>ASST. MANAGER · HR &amp; ADMIN</small>
+    </a>
+    <nav class="navlinks" id="navlinks" aria-label="Primary navigation">
+      <a href="#about">About</a>
+      <a href="#expertise">Competencies</a>
+      <a href="#edge">Edge</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Initiatives</a>
+      <a href="#tools">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu" id="menu" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navlinks">☰</button>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="ambient-orb orb-1" aria-hidden="true"></div>
+    <div class="ambient-orb orb-2" aria-hidden="true"></div>
+    <div class="wrap hero-grid">
+      <div>
+        <div class="status-pill"><span class="status-dot" aria-hidden="true"></span> Asst. Manager – HR &amp; Admin · Apollo Supply Chain</div>
+        <div class="eyebrow">Payroll · Statutory Compliance · Workforce Management</div>
+        <h1>People.<br><span class="grad">Processes.</span><br>Performance.</h1>
+        <p class="hero-lead">
+          HR &amp; Administration professional with 5 years of experience in payroll, statutory compliance, and workforce administration across manufacturing and supply chain—running 300+ employee payroll with zero non-compliance in internal and statutory audits.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#experience">Explore Career Journey <span aria-hidden="true">↗</span></a>
+          <a class="btn" href="#contact">Connect With Me</a>
+        </div>
+        <div class="hero-meta">
+          <span><strong>Location:</strong> Chennai, Tamil Nadu</span>
+          <span><strong>Scope:</strong> 300+ Payroll · Casual Labour &amp; Audits</span>
+          <span><strong>Systems:</strong> HRONE HRMS · New Plant Set-up</span>
+        </div>
+      </div>
+
+      <aside class="hero-card glow-surface" aria-label="Executive snapshot">
+        <div class="hc-top">
+          <div>
+            <div class="hc-kicker">Current Role</div>
+            <div class="hc-role">Asst. Manager – HR &amp; Admin</div>
+            <div class="hc-org">Apollo Supply Chain · Dec 2026 – Present</div>
+          </div>
+          <span class="hc-badge">HRONE Certified</span>
+        </div>
+
+        <div class="hc-stats">
+          <div class="hc-metric accent-blue">
+            <b>5 Years</b>
+            <span>Manufacturing &amp; Supply Chain HR</span>
+          </div>
+          <div class="hc-metric accent-indigo">
+            <b>300+</b>
+            <span>End-to-End Monthly Payroll Scope</span>
+          </div>
+          <div class="hc-metric accent-emerald">
+            <b>Zero</b>
+            <span>Audit Non-Compliance Track Record</span>
+          </div>
+          <div class="hc-metric accent-cyan">
+            <b>4 Languages</b>
+            <span>Tamil, Nepali, Hindi, English</span>
+          </div>
+        </div>
+
+        <ul class="hc-list">
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>EPF, ESIC, ECR, TRRN, P-Tax, TDS on Salary &amp; New Labour Codes</span>
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>HRONE Rollout, New Plant HR/Admin Set-up, 5S &amp; EHS Safety</span>
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Casual Labour Deployment, Compliance Audits &amp; Recruitment</span>
+          </li>
+        </ul>
+
+        <div class="hc-chips">
+          <span class="hc-chip">Advanced Excel &amp; Power Query</span>
+          <span class="hc-chip">HR MIS &amp; Analytics</span>
+          <span class="hc-chip">MBA – HRM (8.0 GPA)</span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- About / Summary -->
+  <section class="band-surface" id="about">
+    <div class="wrap reveal">
+      <div class="section-head">
+        <div class="eyebrow">Professional Summary</div>
+        <h2>Audit-ready precision.<br>Workforce-first leadership.</h2>
+        <p>
+          I build reliable HR and administration systems from the ground up—combining end-to-end payroll for 300+ employees, statutory compliance with zero audit non-compliance, HRONE HRMS implementation, and new plant set-up. Currently leading casual labour deployment, contractor statutory compliance, safety training, and hiring at Apollo Supply Chain, backed by Advanced Excel, Power Query, HR MIS, and AI-assisted productivity workflows.
+        </p>
+      </div>
+
+      <div class="stats">
+        <div class="stat glow-surface">
+          <b class="count" data-target="5">5</b>
+          <span>Years of HR &amp; Admin Experience</span>
+          <small>Manufacturing &amp; Supply Chain</small>
+        </div>
+        <div class="stat glow-surface">
+          <b class="count" data-target="300" data-suffix="+">300+</b>
+          <span>Employees in Payroll Scope</span>
+          <small>End-to-end monthly &amp; F&amp;F cycles</small>
+        </div>
+        <div class="stat glow-surface">
+          <b class="count" data-target="0">0</b>
+          <span>Audit Non-Compliance</span>
+          <small>Internal &amp; statutory audits</small>
+        </div>
+        <div class="stat glow-surface">
+          <b>Ground-Up</b>
+          <span>Systems &amp; Plant Ownership</span>
+          <small>HRONE HRMS, SOPs, 5S &amp; EHS</small>
+        </div>
+      </div>
+
+      <div class="summary-strip">
+        <span><strong>Core Focus:</strong> Payroll &amp; TDS · EPFO/ESIC &amp; Labour Codes · Casual Labour &amp; Contractor Compliance · HR MIS</span>
+        <div class="summary-badges">
+          <span class="pill-tag green">Zero Audit Non-Compliance</span>
+          <span class="pill-tag">HRONE Payroll Certified</span>
+          <span class="pill-tag cyan">Excel &amp; Power Query</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Competencies -->
+  <section id="expertise">
+    <div class="wrap reveal">
+      <div class="section-head">
+        <div class="eyebrow">Core Competencies</div>
+        <h2>Operational pillars &amp; domain mastery</h2>
+        <p>Full-spectrum capability across payroll processing, statutory labour compliance, HR operations, systems standardisation, and plant EHS &amp; safety administration.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card glow-surface">
+          <div class="icon-box icon-blue" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+          </div>
+          <h3>Payroll &amp; Compensation</h3>
+          <p>Accurate end-to-end monthly payroll processing—from attendance validation and salary TDS to bonus, gratuity, and full &amp; final settlements.</p>
+          <div class="tag-list">
+            <span class="mini-tag">End-to-End Payroll</span>
+            <span class="mini-tag">Salary Structure &amp; CTC</span>
+            <span class="mini-tag">Attendance &amp; Leave Recon</span>
+            <span class="mini-tag">Payroll Validation</span>
+            <span class="mini-tag">Bonus, Gratuity &amp; Leave Encashment</span>
+            <span class="mini-tag">Full &amp; Final Settlement</span>
+            <span class="mini-tag">TDS on Salary</span>
+          </div>
+        </article>
+
+        <article class="card glow-surface">
+          <div class="icon-box icon-emerald" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+          </div>
+          <h3>Statutory Compliance</h3>
+          <p>Zero-non-compliance governance across EPF, ESIC, new Labour Codes, contract labour obligations, statutory registers, and audit coordination.</p>
+          <div class="tag-list">
+            <span class="mini-tag">EPF &amp; ESIC</span>
+            <span class="mini-tag">EPFO ECR &amp; TRRN</span>
+            <span class="mini-tag">Professional Tax</span>
+            <span class="mini-tag">Payroll Compliance</span>
+            <span class="mini-tag">New Labour Codes</span>
+            <span class="mini-tag">Contract Labour Compliance</span>
+            <span class="mini-tag">Statutory Registers &amp; Returns</span>
+            <span class="mini-tag">Audit Coordination</span>
+          </div>
+        </article>
+
+        <article class="card glow-surface">
+          <div class="icon-box icon-indigo" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3>HR Operations</h3>
+          <p>Responsive people operations covering recruitment, casual labour management, onboarding, KRA/KPI cycles, grievance resolution, and exits.</p>
+          <div class="tag-list">
+            <span class="mini-tag">Recruitment &amp; Onboarding</span>
+            <span class="mini-tag">Employee Lifecycle</span>
+            <span class="mini-tag">Casual Labour Management</span>
+            <span class="mini-tag">Exit Management</span>
+            <span class="mini-tag">Grievance Handling</span>
+            <span class="mini-tag">KRA / KPI Management</span>
+            <span class="mini-tag">Manpower Planning</span>
+          </div>
+        </article>
+
+        <article class="card glow-surface">
+          <div class="icon-box icon-cyan" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+          </div>
+          <h3>HR Systems &amp; Process</h3>
+          <p>Building structured internal controls, standardising multi-site payroll processes, rolling out HRMS platforms, and automating HR MIS reporting.</p>
+          <div class="tag-list">
+            <span class="mini-tag">HRMS Implementation</span>
+            <span class="mini-tag">HR Policy &amp; SOP Development</span>
+            <span class="mini-tag">Payroll Standardisation</span>
+            <span class="mini-tag">HR MIS &amp; Reporting</span>
+            <span class="mini-tag">Internal Controls</span>
+          </div>
+        </article>
+
+        <article class="card glow-surface">
+          <div class="icon-box icon-amber" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9v.01"/><path d="M9 12v.01"/><path d="M9 15v.01"/></svg>
+          </div>
+          <h3>Administration &amp; Safety</h3>
+          <p>End-to-end site readiness spanning greenfield plant set-up, security, housekeeping, vendor governance, assets, travel, 5S, EHS, and fire safety.</p>
+          <div class="tag-list">
+            <span class="mini-tag">New Plant Set-up</span>
+            <span class="mini-tag">Security &amp; Housekeeping</span>
+            <span class="mini-tag">Contractor &amp; Vendor Mgmt</span>
+            <span class="mini-tag">Purchase &amp; Assets</span>
+            <span class="mini-tag">Travel &amp; Accommodation</span>
+            <span class="mini-tag">5S, EHS &amp; Fire Safety</span>
+          </div>
+        </article>
+
+        <article class="card glow-surface">
+          <div class="icon-box icon-violet" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          </div>
+          <h3>Casual Labour &amp; Safety Audits</h3>
+          <p>Frontline workforce deployment, safety training for contract &amp; casual workers, contractor compliance audits, and corrective action closure.</p>
+          <div class="tag-list">
+            <span class="mini-tag">Manpower Deployment</span>
+            <span class="mini-tag">Worker Safety Training</span>
+            <span class="mini-tag">Safety &amp; Statutory Audits</span>
+            <span class="mini-tag">Corrective Action Closure</span>
+            <span class="mini-tag">CL to Executive Hiring</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Professional Edge Spotlight -->
+  <section id="edge">
+    <div class="wrap reveal">
+      <div class="edge-panel">
+        <div class="eyebrow" style="justify-content:center">Professional Edge</div>
+        <h2>Operational HR,<span>built for real-world scale.</span></h2>
+        <p class="intro">
+          Combining hands-on industrial and supply-chain operations with structured HRMS workflows, Power Query analytics, and audit-tested internal controls.
+        </p>
+        <div class="edge-grid">
+          <article class="edge-card">
+            <h3>Zero Audit Non-Compliance</h3>
+            <p>Maintained complete EPF, ESIC, ECR, TRRN, Labour Code, and statutory register accuracy across internal and government audits.</p>
+          </article>
+          <article class="edge-card">
+            <h3>Ground-Up HR Systems</h3>
+            <p>Built new-plant HR &amp; admin operations from scratch—policies, SOPs, 5S, EHS, fire safety, security, and payroll procedures.</p>
+          </article>
+          <article class="edge-card">
+            <h3>HRMS &amp; Data Fluency</h3>
+            <p>Led HRONE implementation and streamlined payroll reconciliations using Advanced Excel, Power Query, Basic VBA, and AI tools.</p>
+          </article>
+          <article class="edge-card">
+            <h3>Shop-Floor to Leadership</h3>
+            <p>Manages casual labour deployment and contractor safety audits on the floor while delivering C&amp;B MIS dashboards to management.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="band-surface" id="experience">
+    <div class="wrap reveal">
+      <div class="section-head">
+        <div class="eyebrow">Professional Experience</div>
+        <h2>Career track &amp; operational impact</h2>
+        <p>Five years of progressive ownership across automotive manufacturing, plastics &amp; packaging, and supply chain operations.</p>
+      </div>
+
+      <div class="timeline">
+        <!-- Apollo Supply Chain -->
+        <article class="exp-card current glow-surface">
+          <div class="exp-head">
+            <div>
+              <div class="exp-org">Apollo Supply Chain</div>
+              <h3 class="exp-title">Asst. Manager – HR &amp; Admin</h3>
+              <div class="exp-sub">Workforce Operations, Casual Labour &amp; Contractor Compliance</div>
+            </div>
+            <span class="exp-time live">● Dec 2026 – Present</span>
+          </div>
+          <ul class="exp-list">
+            <li><strong>HR &amp; Workforce Operations:</strong> Manage day-to-day HR operations, casual labour requirements, manpower deployment, and attendance.</li>
+            <li><strong>Multi-Tier Recruitment:</strong> Recruit Casual Labour (CL), Technicians, Team Leaders, and Executives.</li>
+            <li><strong>Safety Training:</strong> Conduct structured safety training for contract and casual workers.</li>
+            <li><strong>Compliance &amp; Safety Audits:</strong> Audit contractor statutory compliance records and safety practices; track corrective actions to closure.</li>
+          </ul>
+        </article>
+
+        <!-- Maruthi Plastics -->
+        <article class="exp-card glow-surface">
+          <div class="exp-head">
+            <div>
+              <div class="exp-org">Maruthi Plastics &amp; Packaging Chennai Pvt. Ltd. · Egmore &amp; Redhills, Chennai</div>
+              <h3 class="exp-title">Senior Executive – HR &amp; Admin</h3>
+              <div class="exp-sub">Promoted from Executive – Admin &amp; HR · Multi-Site Payroll, Compliance &amp; Plant Set-up</div>
+            </div>
+            <span class="exp-time">Feb 2024 – Nov 2026</span>
+          </div>
+
+          <div class="role-ladder">
+            <div class="role-step">Senior Executive – HR &amp; Admin <span>(Mar 2025 – Nov 2026)</span></div>
+            <span aria-hidden="true" style="color:var(--subtle)">←</span>
+            <div class="role-step">Executive – Admin &amp; HR <span>(Feb 2024 – Mar 2025)</span></div>
+          </div>
+
+          <div class="exp-pillars">
+            <div class="pillar">
+              <h4>Payroll &amp; Monthly Reconciliation (300+ Staff)</h4>
+              <p>Ran end-to-end payroll for 300+ employees covering salary calculation, deductions, PF, ESIC, Professional Tax, incentives, overtime, and leave encashment, with monthly reconciliation and discrepancy resolution.</p>
+            </div>
+            <div class="pillar">
+              <h4>Benefits, Settlements &amp; Reimbursements</h4>
+              <p>Processed Bonus, Gratuity, HRA, LTA, Superannuation, and Full &amp; Final settlements; verified reimbursement claims and petty cash against policy and supporting documents.</p>
+            </div>
+            <div class="pillar">
+              <h4>Statutory Compliance &amp; Zero-Deviation Audits</h4>
+              <p>Maintained PF, ESIC, ECR, and TRRN filings and statutory registers (Wage Register, Muster Roll, Attendance, Leave, Grievance, Training)—achieving zero non-compliance in internal and statutory audits.</p>
+            </div>
+            <div class="pillar">
+              <h4>HRONE HRMS &amp; New Plant Set-up</h4>
+              <p>Led HRONE Payroll implementation (master data, migration, configuration, attendance integration, user training) and standardised branch-wise, shift-wise, and monthly payroll. Planned and executed new plant HR/admin set-up: manpower plan, policies, SOPs, payroll/attendance procedures, security, housekeeping, 5S, and safety &amp; fire protocols.</p>
+            </div>
+            <div class="pillar">
+              <h4>Recruitment, KRA/KPI &amp; Multi-Site Records</h4>
+              <p>Owned full-cycle recruitment (requisitions, JDs, sourcing, interviews, BGV, offers, onboarding); designed KRAs/KPIs across departments and coordinated appraisal cycles; managed attendance, leave, shift scheduling, and employee records across multiple locations while validating payroll inputs.</p>
+            </div>
+            <div class="pillar">
+              <h4>Contractors, Plant Admin &amp; MIS Documentation</h4>
+              <p>Verified contractor invoices and statutory documents (GST, TDS, PF, ESIC, P-Tax) for vendor payments; oversaw security, housekeeping, transport, accommodation, travel, CUG plans, procurement, facility upkeep, events, RGP/NRGP, POs, Delivery Challans, GRN, Work Orders, and scrap docs. Built HR MIS, payroll/manpower/C&amp;B statements, dashboards, and accessible HR SOPs.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Imperial Auto Industries -->
+        <article class="exp-card glow-surface">
+          <div class="exp-head">
+            <div>
+              <div class="exp-org">Imperial Auto Industries · Sriperumbudur, Chennai</div>
+              <h3 class="exp-title">Executive – Admin &amp; HR</h3>
+              <div class="exp-sub">Manufacturing HR, Biometric Attendance &amp; Contract Workforce Compliance</div>
+            </div>
+            <span class="exp-time">Dec 2021 – Jan 2024</span>
+          </div>
+          <ul class="exp-list">
+            <li><strong>Contract Workforce Compliance:</strong> Managed PF and ESIC registration, monthly contributions, and contractor compliance for a large contract workforce.</li>
+            <li><strong>Biometric &amp; Muster Rolls:</strong> Maintained muster rolls, contractor employee records, and biometric attendance reconciliation across <strong>ESSL</strong> and <strong>Savior</strong> systems.</li>
+            <li><strong>Contractor Billing &amp; Vendors:</strong> Handled contractor billing, invoice verification, vendor coordination, and payment documentation.</li>
+            <li><strong>Employee Lifecycle &amp; Queries:</strong> Supported recruitment, onboarding, appointment letters, benefits, exit formalities, Bonus distribution, and PF queries.</li>
+            <li><strong>Gate Operations &amp; Performance:</strong> Supervised gate operations, security, and housekeeping; implemented structured performance feedback.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Initiatives & Research -->
+  <section id="projects">
+    <div class="wrap reveal">
+      <div class="section-head">
+        <div class="eyebrow">Key Initiatives &amp; Research</div>
+        <h2>Systems built &amp; delivered</h2>
+        <p>High-ownership HR transformations, statutory compliance programs, and applied academic research driving consistent operational execution.</p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card glow-surface">
+          <div class="project-meta">
+            <span class="project-type">Plant Launch</span>
+            <span class="project-date">Maruthi Plastics</span>
+          </div>
+          <h3>New Plant HR &amp; Admin Set-up</h3>
+          <p>Planned and executed greenfield HR and admin readiness—covering manpower planning, HR policies, SOPs, attendance &amp; payroll workflows, security, housekeeping, 5S, and safety &amp; fire protocols.</p>
+          <div class="tag-list">
+            <span class="mini-tag">Greenfield Set-up</span>
+            <span class="mini-tag">5S &amp; Fire Safety</span>
+            <span class="mini-tag">SOP Framework</span>
+          </div>
+        </article>
+
+        <article class="project-card glow-surface">
+          <div class="project-meta">
+            <span class="project-type">HRMS Transformation</span>
+            <span class="project-date">300+ Employees</span>
+          </div>
+          <h3>HRONE Payroll &amp; HRMS Implementation</h3>
+          <p>Led end-to-end HRONE rollout covering master data, migration, configuration, biometric attendance integration, and user training—standardising branch-wise, shift-wise, and monthly payroll processes.</p>
+          <div class="tag-list">
+            <span class="mini-tag">HRONE Payroll</span>
+            <span class="mini-tag">Data Migration</span>
+            <span class="mini-tag">Shift Standardisation</span>
+          </div>
+        </article>
+
+        <article class="project-card glow-surface">
+          <div class="project-meta">
+            <span class="project-type">Safety &amp; Governance</span>
+            <span class="project-date">Apollo Supply Chain</span>
+          </div>
+          <h3>Casual Labour Safety &amp; Compliance Audits</h3>
+          <p>Conducted safety training for contract and casual workers while auditing contractor statutory compliance records and safety practices—tracking corrective actions through to closure.</p>
+          <div class="tag-list">
+            <span class="mini-tag">Safety Training</span>
+            <span class="mini-tag">Statutory Audits</span>
+            <span class="mini-tag">CAPA Closure</span>
+          </div>
+        </article>
+
+        <article class="project-card glow-surface">
+          <div class="project-meta">
+            <span class="project-type">MBA Research Project</span>
+            <span class="project-date">Jun – Dec 2023</span>
+          </div>
+          <h3>Employee Job Satisfaction Level Analysis</h3>
+          <p>Completed structured workforce research for the MBA in Human Resource Management at the University of Madras—evaluating job satisfaction drivers, engagement factors, and actionable retention insights.</p>
+          <div class="tag-list">
+            <span class="mini-tag">Workforce Research</span>
+            <span class="mini-tag">Engagement Analysis</span>
+            <span class="mini-tag">University of Madras</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Skills, Education & Languages -->
+  <section class="band-surface" id="tools">
+    <div class="wrap reveal">
+      <div class="section-head">
+        <div class="eyebrow">Technical Toolkit &amp; Credentials</div>
+        <h2>Tools, analytics &amp; learning foundation</h2>
+        <p>Combining payroll platforms, biometric attendance hardware, Excel analytics, and AI productivity tools to elevate HR execution.</p>
+      </div>
+
+      <div class="skill-groups">
+        <div class="skill-group glow-surface">
+          <h3><span class="dot-badge" style="background:var(--blue)"></span> HRMS &amp; Attendance</h3>
+          <div class="tools">
+            <span class="tool">HRONE</span>
+            <span class="tool">WalletHR</span>
+            <span class="tool">ESSL</span>
+            <span class="tool">Presence 360</span>
+            <span class="tool">Savior Biometric Systems</span>
+          </div>
+        </div>
+
+        <div class="skill-group glow-surface">
+          <h3><span class="dot-badge" style="background:var(--emerald)"></span> Excel &amp; Analytics</h3>
+          <div class="tools">
+            <span class="tool">Advanced Excel</span>
+            <span class="tool">Power Query</span>
+            <span class="tool">Basic VBA</span>
+            <span class="tool">Payroll Reconciliation</span>
+            <span class="tool">HR MIS Reporting</span>
+          </div>
+        </div>
+
+        <div class="skill-group glow-surface">
+          <h3><span class="dot-badge" style="background:var(--cyan)"></span> Productivity</h3>
+          <div class="tools">
+            <span class="tool">Microsoft 365 (Word, Teams, Outlook, SharePoint)</span>
+            <span class="tool">Google Workspace</span>
+            <span class="tool">Notion</span>
+          </div>
+        </div>
+
+        <div class="skill-group glow-surface">
+          <h3><span class="dot-badge" style="background:var(--indigo)"></span> AI &amp; Design</h3>
+          <div class="tools">
+            <span class="tool">ChatGPT</span>
+            <span class="tool">Gemini</span>
+            <span class="tool">Claude</span>
+            <span class="tool">NotebookLM</span>
+            <span class="tool">Napkin AI</span>
+            <span class="tool">Canva</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="foundation-grid">
+        <article class="edu-card glow-surface">
+          <div class="edu-year">2022 – 2023</div>
+          <h3>MBA – Human Resource Management</h3>
+          <p>University of Madras, Chennai</p>
+          <span class="gpa-badge">GPA 8.0</span>
+        </article>
+
+        <article class="edu-card glow-surface">
+          <div class="edu-year">2018 – 2021</div>
+          <h3>B.Com – Accounts</h3>
+          <p>University of Madras, Chennai</p>
+          <span class="gpa-badge">GPA 7.5</span>
+        </article>
+
+        <article class="edu-card glow-surface">
+          <div class="edu-year">Certification</div>
+          <h3>HRONE Payroll HRMS Certified</h3>
+          <p>Payroll Processing &amp; Statutory Compliance</p>
+          <span class="gpa-badge">Certified Specialist</span>
+        </article>
+      </div>
+
+      <div class="lang-panel glow-surface">
+        <h3>Languages Spoken</h3>
+        <div class="lang-grid">
+          <div class="lang-item">
+            <div class="lang-top"><strong>Tamil</strong><span>Native</span></div>
+            <div class="lang-bar"><div class="lang-fill" style="width:100%"></div></div>
+          </div>
+          <div class="lang-item">
+            <div class="lang-top"><strong>Nepali</strong><span>Native</span></div>
+            <div class="lang-bar"><div class="lang-fill" style="width:100%"></div></div>
+          </div>
+          <div class="lang-item">
+            <div class="lang-top"><strong>Hindi</strong><span>Full Professional</span></div>
+            <div class="lang-bar"><div class="lang-fill" style="width:92%"></div></div>
+          </div>
+          <div class="lang-item">
+            <div class="lang-top"><strong>English</strong><span>Professional Working</span></div>
+            <div class="lang-bar"><div class="lang-fill" style="width:86%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="wrap reveal">
+      <div class="contact-box glow-surface">
+        <div>
+          <div class="eyebrow">Get In Touch</div>
+          <h2>Let's connect<br><span>professionally.</span></h2>
+          <div class="contact-tags" aria-label="Professional role tags">
+            <span class="pro-tag emerald"><span class="pro-dot" aria-hidden="true"></span>Asst. Manager – HR &amp; Admin</span>
+            <span class="pro-tag">Payroll &amp; Statutory Compliance</span>
+            <span class="pro-tag slate">Chennai · 5 Yrs Experience</span>
+          </div>
+          <p>Open to leadership conversations on HR operations, multi-site payroll, statutory compliance, casual labour management, and plant administration.</p>
+          <div class="contact-details">
+            <span><strong>Email:</strong> <a href="mailto:ranagms37@gmail.com">ranagms37@gmail.com</a></span>
+            <span><strong>Phone:</strong> <a href="tel:+918124003585"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+91 81240 03585</a></span>
+            <span><strong>Location:</strong> Chennai, Tamil Nadu, India</span>
+          </div>
+          <span class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></span>
+        </div>
+
+        <div class="contact-actions">
+          <a class="btn primary" href="mailto:ranagms37@gmail.com">Send an Email <span aria-hidden="true">↗</span></a>
+          <a class="btn call-btn" href="tel:+918124003585" aria-label="Call Jack Bahadur Rana at +91 81240 03585">
+            <span class="call-icon" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </span>
+            <span>Call Now</span>
+            <span class="call-tag">Direct</span>
+          </a>
+          <button class="btn" id="copyEmailBtn" type="button">Copy Email</button>
+          <a class="btn" href="https://www.linkedin.com/in/jack-rana" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <span>© <span id="year">2026</span> Jack Bahadur Rana · Asst. Manager – HR &amp; Admin</span>
+    <span>People · Processes · Performance</span>
+  </div>
+</footer>
+
+<button class="backtop" id="backtop" type="button" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+
+<script>
+const menu = document.getElementById('menu');
+const nav = document.getElementById('navlinks');
+const navAnchors = Array.from(nav.querySelectorAll('a'));
+
+function setMenuOpen(open) {
+  nav.classList.toggle('open', open);
+  menu.setAttribute('aria-expanded', String(open));
+}
+
+menu.addEventListener('click', () => setMenuOpen(!nav.classList.contains('open')));
+navAnchors.forEach(a => a.addEventListener('click', () => setMenuOpen(false)));
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && nav.classList.contains('open')) {
+    setMenuOpen(false);
+    menu.focus();
+  }
+});
+
+// Reveal sections on scroll
+const revealObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.1 });
+document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+// Animated stat counters (respect reduced motion)
+const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+let counted = false;
+const statsEl = document.querySelector('.stats');
+if (statsEl && !prefersReducedMotion) {
+  const countObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting && !counted) {
+        counted = true;
+        document.querySelectorAll('.count').forEach(el => {
+          const target = Number(el.dataset.target);
+          const suffix = el.dataset.suffix || '';
+          if (target === 0) {
+            el.textContent = '0' + suffix;
+            return;
+          }
+          const start = performance.now();
+          const duration = 1100;
+          function step(now) {
+            const p = Math.min((now - start) / duration, 1);
+            const ease = 1 - Math.pow(1 - p, 3);
+            el.textContent = Math.round(target * ease) + suffix;
+            if (p < 1) requestAnimationFrame(step);
+          }
+          requestAnimationFrame(step);
+        });
+        countObserver.disconnect();
+      }
+    });
+  }, { threshold: 0.3 });
+  countObserver.observe(statsEl);
+}
+
+// Light, non-distracting mouse-point follow glow & subtle card sheen
+const canHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+const cursorGlow = document.getElementById('cursorGlow');
+const cursorDot = document.getElementById('cursorDot');
+
+if (canHover && !prefersReducedMotion && cursorGlow && cursorDot) {
+  let targetX = window.innerWidth * 0.5;
+  let targetY = window.innerHeight * 0.35;
+  let glowX = targetX, glowY = targetY;
+  let dotX = targetX, dotY = targetY;
+  let pointerVisible = false;
+  let animRunning = false;
+
+  function renderCursor() {
+    glowX += (targetX - glowX) * 0.12;
+    glowY += (targetY - glowY) * 0.12;
+    dotX += (targetX - dotX) * 0.28;
+    dotY += (targetY - dotY) * 0.28;
+
+    cursorGlow.style.transform = `translate3d(${glowX.toFixed(1)}px, ${glowY.toFixed(1)}px, 0)`;
+    cursorDot.style.transform = `translate3d(${dotX.toFixed(1)}px, ${dotY.toFixed(1)}px, 0)`;
+
+    const settled =
+      Math.abs(targetX - glowX) < 0.25 &&
+      Math.abs(targetY - glowY) < 0.25 &&
+      Math.abs(targetX - dotX) < 0.25 &&
+      Math.abs(targetY - dotY) < 0.25;
+
+    if (!settled) {
+      requestAnimationFrame(renderCursor);
+    } else {
+      animRunning = false;
+    }
+  }
+
+  function startLoop() {
+    if (!animRunning) {
+      animRunning = true;
+      requestAnimationFrame(renderCursor);
+    }
+  }
+
+  document.addEventListener('pointermove', e => {
+    targetX = e.clientX;
+    targetY = e.clientY;
+    if (!pointerVisible) {
+      pointerVisible = true;
+      glowX = targetX; glowY = targetY;
+      dotX = targetX; dotY = targetY;
+      cursorGlow.style.opacity = '1';
+      cursorDot.style.opacity = '1';
+    }
+    const isInteractive = Boolean(e.target.closest('a, button, .tool'));
+    cursorDot.classList.toggle('interactive', isInteractive);
+    startLoop();
+  }, { passive: true });
+
+  document.addEventListener('pointerleave', () => {
+    pointerVisible = false;
+    cursorGlow.style.opacity = '0';
+    cursorDot.style.opacity = '0';
+  });
+
+  // Card hover light sheen tracking
+  document.querySelectorAll('.glow-surface').forEach(card => {
+    card.addEventListener('pointermove', e => {
+      const rect = card.getBoundingClientRect();
+      card.style.setProperty('--mx', (e.clientX - rect.left) + 'px');
+      card.style.setProperty('--my', (e.clientY - rect.top) + 'px');
+    }, { passive: true });
+  });
+}
+
+// Scroll progress bar, back-to-top button, and active nav highlight
+const progress = document.getElementById('progress');
+const topBtn = document.getElementById('backtop');
+const sections = navAnchors
+  .map(a => document.querySelector(a.getAttribute('href')))
+  .filter(Boolean);
+
+function onScroll() {
+  const max = document.documentElement.scrollHeight - window.innerHeight;
+  progress.style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + '%';
+  topBtn.classList.toggle('show', window.scrollY > 460);
+
+  let currentId = '';
+  for (const sec of sections) {
+    if (window.scrollY >= sec.offsetTop - 130) currentId = sec.id;
+  }
+  navAnchors.forEach(a => {
+    a.classList.toggle('active', a.getAttribute('href') === '#' + currentId);
+  });
+}
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+
+topBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// Copy email helper
+const copyBtn = document.getElementById('copyEmailBtn');
+const copyFeedback = document.getElementById('copyFeedback');
+if (copyBtn && copyFeedback) {
+  copyBtn.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText('ranagms37@gmail.com');
+      copyFeedback.textContent = 'Email copied: ranagms37@gmail.com';
+    } catch {
+      copyFeedback.textContent = 'Email: ranagms37@gmail.com';
+    }
+    setTimeout(() => { copyFeedback.textContent = ''; }, 3000);
+  });
+}
+
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./service-worker.js').catch(err => {
+      console.warn('Service worker registration failed:', err);
+    });
+  });
+}
+</script>
+</body>
+</html>
