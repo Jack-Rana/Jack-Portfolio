@@ -3,21 +3,95 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-<meta name="theme-color" content="#ffffff" />
+<meta name="theme-color" content="#ffffff" id="themeColorMeta" />
+<meta name="robots" content="index, follow" />
 <meta name="mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="default" />
 <link rel="manifest" href="manifest.json" />
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
+<link rel="icon" type="image/png" sizes="512x512" href="icons/icon-512.png" />
 <link rel="apple-touch-icon" href="icons/icon-192.png" />
 <title>Jack Bahadur Rana | Asst. Manager – HR &amp; Admin | Payroll, Statutory Compliance &amp; Workforce Management</title>
 <meta name="description" content="Jack Bahadur Rana — Asst. Manager – HR &amp; Admin with 5 years of manufacturing and supply chain experience across end-to-end payroll (300+ employees), zero-non-compliance statutory audits, HRONE HRMS, new plant set-up, and casual labour management." />
+
+<!-- Open Graph & Social Previews -->
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="en_IN" />
+<meta property="og:site_name" content="Jack Bahadur Rana Portfolio" />
+<meta property="og:title" content="Jack Bahadur Rana | Asst. Manager – HR &amp; Admin" />
+<meta property="og:description" content="5 years of manufacturing &amp; supply chain HR experience: 300+ employee end-to-end payroll, zero-non-compliance statutory audits, HRONE HRMS rollout, new plant set-up, and casual labour operations." />
+<meta property="og:image" content="icons/og-card.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Jack Bahadur Rana — Asst. Manager HR and Admin Portfolio" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Jack Bahadur Rana | Asst. Manager – HR &amp; Admin" />
+<meta name="twitter:description" content="Payroll (300+ staff), statutory compliance (zero audit deviations), HRONE HRMS, new plant set-up &amp; workforce management." />
+<meta name="twitter:image" content="icons/og-card.png" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Jack Bahadur Rana",
+  "jobTitle": "Asst. Manager – HR & Admin",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Apollo Supply Chain"
+  },
+  "email": "mailto:ranagms37@gmail.com",
+  "telephone": "+91-81240-03585",
+  "url": "https://www.linkedin.com/in/jack-rana",
+  "sameAs": [
+    "https://www.linkedin.com/in/jack-rana"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Chennai",
+    "addressRegion": "Tamil Nadu",
+    "addressCountry": "IN"
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "University of Madras"
+  },
+  "knowsLanguage": ["Tamil", "Nepali", "Hindi", "English"],
+  "knowsAbout": [
+    "End-to-End Payroll",
+    "Statutory Compliance",
+    "EPF & ESIC",
+    "New Labour Codes",
+    "HRONE HRMS",
+    "New Plant HR & Admin Set-up",
+    "Casual Labour Management",
+    "EHS & Safety Audits"
+  ]
+}
+</script>
+
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('jack-rana-theme');
+    if (saved === 'dark') {
+      document.documentElement.setAttribute('data-theme', 'dark');
+      var meta = document.getElementById('themeColorMeta');
+      if (meta) meta.setAttribute('content', '#08101f');
+    }
+  } catch (e) {}
+})();
+</script>
+
 <style>
 :root{
   --bg:#ffffff;
   --surface:#f8fafc;
   --surface-alt:#f1f5f9;
   --card:#ffffff;
+  --topbar-bg:rgba(255,255,255,.90);
+  --hero-grad:linear-gradient(180deg,#ffffff 0%,#f8fbff 100%);
+  --grid-line:rgba(15,23,42,.028);
   --ink:#0f172a;
   --ink-2:#334155;
   --muted:#475569;
@@ -31,10 +105,70 @@
   --violet:#7c3aed;
   --line:#e2e8f0;
   --line-strong:#cbd5e1;
+  --tint-blue-bg:#eff6ff;
+  --tint-blue-fg:#1d4ed8;
+  --tint-blue-bd:#bfdbfe;
+  --tint-green-bg:#ecfdf5;
+  --tint-green-fg:#065f46;
+  --tint-green-bd:#a7f3d0;
+  --tint-indigo-bg:#eef2ff;
+  --tint-indigo-fg:#4338ca;
+  --tint-indigo-bd:#c7d2fe;
+  --tint-cyan-bg:#ecfeff;
+  --tint-cyan-fg:#155e75;
+  --tint-cyan-bd:#a5f3fc;
+  --tint-amber-bg:#fffbeb;
+  --tint-amber-bd:#fde68a;
+  --tint-violet-bg:#f5f3ff;
+  --tint-violet-bd:#ddd6fe;
   --shadow-sm:0 4px 16px -4px rgba(15,23,42,.06);
   --shadow-md:0 14px 34px -12px rgba(15,23,42,.10);
   --shadow-accent:0 14px 32px -10px rgba(37,99,235,.26);
+  --card-shadow:0 24px 60px -24px rgba(15,23,42,.14),0 0 0 1px rgba(255,255,255,.9) inset;
 }
+
+[data-theme="dark"]{
+  --bg:#08101f;
+  --surface:#0d172a;
+  --surface-alt:#152238;
+  --card:#0f1b31;
+  --topbar-bg:rgba(8,16,31,.88);
+  --hero-grad:linear-gradient(180deg,#08101f 0%,#0b1529 100%);
+  --grid-line:rgba(148,163,184,.055);
+  --ink:#f1f5f9;
+  --ink-2:#cbd5e1;
+  --muted:#94a3b8;
+  --subtle:#94a3b8;
+  --blue:#60a5fa;
+  --indigo:#818cf8;
+  --cyan:#22d3ee;
+  --emerald:#34d399;
+  --amber:#fbbf24;
+  --violet:#a78bfa;
+  --line:rgba(148,163,184,.18);
+  --line-strong:rgba(148,163,184,.30);
+  --tint-blue-bg:rgba(37,99,235,.16);
+  --tint-blue-fg:#93c5fd;
+  --tint-blue-bd:rgba(96,165,250,.35);
+  --tint-green-bg:rgba(5,150,105,.16);
+  --tint-green-fg:#6ee7b7;
+  --tint-green-bd:rgba(52,211,153,.35);
+  --tint-indigo-bg:rgba(79,70,229,.18);
+  --tint-indigo-fg:#c7d2fe;
+  --tint-indigo-bd:rgba(129,140,248,.35);
+  --tint-cyan-bg:rgba(8,145,178,.16);
+  --tint-cyan-fg:#67e8f9;
+  --tint-cyan-bd:rgba(34,211,238,.35);
+  --tint-amber-bg:rgba(217,119,6,.16);
+  --tint-amber-bd:rgba(251,191,36,.35);
+  --tint-violet-bg:rgba(124,58,237,.18);
+  --tint-violet-bd:rgba(167,139,250,.35);
+  --shadow-sm:0 4px 18px -4px rgba(2,6,23,.45);
+  --shadow-md:0 16px 38px -12px rgba(2,6,23,.60);
+  --shadow-accent:0 14px 32px -10px rgba(37,99,235,.38);
+  --card-shadow:0 24px 60px -24px rgba(2,6,23,.65),0 0 0 1px rgba(148,163,184,.12) inset;
+}
+
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
@@ -45,37 +179,40 @@ body{
   line-height:1.6;
   overflow-x:hidden;
   -webkit-font-smoothing:antialiased;
+  transition:background-color .25s ease,color .25s ease;
 }
 a{color:inherit;text-decoration:none}
 button{font:inherit;cursor:pointer}
 a,button{touch-action:manipulation;-webkit-tap-highlight-color:rgba(37,99,235,.12)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
 .wrap{width:min(1180px,92%);margin:auto;position:relative;z-index:2}
+
+/* Accessibility Skip Link */
+.skip-link{
+  position:fixed;top:-100px;left:16px;z-index:60;
+  padding:10px 16px;border-radius:10px;
+  background:var(--blue);color:#fff;font-size:13px;font-weight:700;
+  transition:top .15s ease;
+}
+.skip-link:focus{top:12px}
 
 /* Light Mouse-Follow Glow Layer (Subtle, Non-Distracting) */
 .cursor-glow{
-  position:fixed;
-  top:0;left:0;
+  position:fixed;top:0;left:0;
   width:420px;height:420px;
   margin-left:-210px;margin-top:-210px;
-  border-radius:50%;
-  pointer-events:none;
-  z-index:1;
-  opacity:0;
+  border-radius:50%;pointer-events:none;z-index:1;opacity:0;
   background:radial-gradient(circle,rgba(37,99,235,.08) 0%,rgba(8,145,178,.05) 36%,rgba(79,70,229,.02) 60%,transparent 74%);
-  transition:opacity .45s ease;
-  will-change:transform,opacity;
+  transition:opacity .45s ease;will-change:transform,opacity;
 }
 .cursor-dot{
-  position:fixed;
-  top:0;left:0;
+  position:fixed;top:0;left:0;
   width:22px;height:22px;
   margin-left:-11px;margin-top:-11px;
   border-radius:50%;
   border:1px solid rgba(37,99,235,.22);
   background:rgba(56,189,248,.06);
-  pointer-events:none;
-  z-index:35;
-  opacity:0;
+  pointer-events:none;z-index:35;opacity:0;
   transition:opacity .35s ease,width .2s ease,height .2s ease,margin .2s ease,border-color .2s ease;
   will-change:transform,opacity;
 }
@@ -99,7 +236,7 @@ a,button{touch-action:manipulation;-webkit-tap-highlight-color:rgba(37,99,235,.1
 .topbar{
   position:fixed;top:0;left:0;right:0;z-index:30;
   padding-top:env(safe-area-inset-top,0px);
-  background:rgba(255,255,255,.90);
+  background:var(--topbar-bg);
   backdrop-filter:blur(16px);
   -webkit-backdrop-filter:blur(16px);
   border-bottom:1px solid var(--line);
@@ -118,29 +255,42 @@ a,button{touch-action:manipulation;-webkit-tap-highlight-color:rgba(37,99,235,.1
   content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;border-radius:99px;
   background:linear-gradient(90deg,var(--blue),var(--cyan));
 }
+.nav-actions{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.icon-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-width:40px;min-height:40px;padding:8px;border-radius:10px;
+  background:var(--card);border:1px solid var(--line-strong);
+  color:var(--ink);transition:border-color .2s,color .2s,background-color .2s,transform .2s;
+}
+.icon-btn:hover{border-color:var(--blue);color:var(--blue)}
+.theme-toggle .icon-sun{display:none}
+[data-theme="dark"] .theme-toggle .icon-sun{display:block}
+[data-theme="dark"] .theme-toggle .icon-moon{display:none}
 .menu{
   display:none;min-width:44px;min-height:44px;align-items:center;justify-content:center;
-  background:#fff;border:1px solid var(--line-strong);border-radius:10px;
-  color:var(--ink);padding:8px 11px;line-height:1;
+  background:var(--card);border:1px solid var(--line-strong);border-radius:10px;
+  color:var(--ink);padding:8px 11px;line-height:1;font-size:18px;
 }
 .menu:hover{border-color:var(--blue);color:var(--blue)}
+
+/* Print-only executive header */
+.print-resume-header{display:none}
 
 /* Hero */
 .hero{
   min-height:100vh;display:flex;align-items:center;padding:116px 0 78px;
   position:relative;isolation:isolate;overflow:hidden;
-  background:linear-gradient(180deg,#ffffff 0%,#f8fbff 100%);
+  background:var(--hero-grad);
   border-bottom:1px solid var(--line);
 }
 .hero::before{
   content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
   background-image:
-    linear-gradient(to right,rgba(15,23,42,.028) 1px,transparent 1px),
-    linear-gradient(to bottom,rgba(15,23,42,.028) 1px,transparent 1px);
+    linear-gradient(to right,var(--grid-line) 1px,transparent 1px),
+    linear-gradient(to bottom,var(--grid-line) 1px,transparent 1px);
   background-size:64px 64px;
   mask-image:radial-gradient(circle at 60% 40%,#000 35%,transparent 85%);
 }
-/* Gentle floating ambient glow orbs */
 .ambient-orb{
   position:absolute;border-radius:50%;pointer-events:none;z-index:0;
   filter:blur(52px);will-change:transform,opacity;
@@ -164,9 +314,7 @@ a,button{touch-action:manipulation;-webkit-tap-highlight-color:rgba(37,99,235,.1
   100%{transform:translate3d(28px,-22px,0) scale(1.06);opacity:.9}
 }
 
-.hero-grid{
-  display:grid;grid-template-columns:1.12fr .88fr;gap:42px;align-items:center;
-}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:42px;align-items:center}
 .eyebrow{
   display:inline-flex;align-items:center;gap:10px;
   font-size:11.5px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;
@@ -179,8 +327,8 @@ a,button{touch-action:manipulation;-webkit-tap-highlight-color:rgba(37,99,235,.1
 .status-pill{
   display:inline-flex;align-items:center;gap:8px;
   padding:6px 13px;border-radius:999px;
-  background:#ecfdf5;border:1px solid #a7f3d0;
-  color:#065f46;font-size:12px;font-weight:600;margin-bottom:18px;
+  background:var(--tint-green-bg);border:1px solid var(--tint-green-bd);
+  color:var(--tint-green-fg);font-size:12px;font-weight:600;margin-bottom:18px;
   animation:softPillGlow 4.5s ease-in-out infinite;
 }
 @keyframes softPillGlow{
@@ -207,21 +355,19 @@ a,button{touch-action:manipulation;-webkit-tap-highlight-color:rgba(37,99,235,.1
   0%,100%{background-position:0% 50%}
   50%{background-position:100% 50%}
 }
-.hero-lead{
-  color:var(--ink-2);font-size:17px;max-width:610px;margin:0;
-}
+.hero-lead{color:var(--ink-2);font-size:17px;max-width:610px;margin:0}
 .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
 .btn{
   display:inline-flex;align-items:center;justify-content:center;gap:9px;
   padding:13px 20px;border-radius:999px;
-  border:1px solid var(--line-strong);background:#fff;color:var(--ink);
-  font-size:13.5px;font-weight:650;
-  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease,background .22s ease;
+  border:1px solid var(--line-strong);background:var(--card);color:var(--ink);
+  font-size:13.5px;font-weight:600;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease,background-color .22s ease;
 }
 .btn:hover{transform:translateY(-2px);border-color:var(--blue);box-shadow:var(--shadow-sm)}
 .btn.primary{
   border:0;color:#fff;
-  background:linear-gradient(105deg,var(--blue),var(--indigo));
+  background:linear-gradient(105deg,#2563eb,#4f46e5);
   box-shadow:var(--shadow-accent);
   animation:ctaGlow 4.5s ease-in-out infinite;
 }
@@ -235,17 +381,12 @@ a,button{touch-action:manipulation;-webkit-tap-highlight-color:rgba(37,99,235,.1
   border-top:1px solid var(--line);font-size:13px;color:var(--muted);
 }
 .hero-meta span{display:inline-flex;align-items:center;gap:7px}
-.hero-meta strong{color:var(--ink);font-weight:650}
+.hero-meta strong{color:var(--ink);font-weight:600}
 
 /* Interactive subtle sheen on cards */
-.glow-surface{
-  position:relative;
-  overflow:hidden;
-}
+.glow-surface{position:relative;overflow:hidden}
 .glow-surface::after{
-  content:"";
-  position:absolute;inset:0;pointer-events:none;border-radius:inherit;
-  opacity:0;
+  content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;opacity:0;
   background:radial-gradient(280px circle at var(--mx,50%) var(--my,50%),rgba(37,99,235,.06),rgba(8,145,178,.03) 45%,transparent 75%);
   transition:opacity .3s ease;
 }
@@ -253,8 +394,8 @@ a,button{touch-action:manipulation;-webkit-tap-highlight-color:rgba(37,99,235,.1
 
 /* Hero Executive Snapshot Card */
 .hero-card{
-  background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;
-  box-shadow:0 24px 60px -24px rgba(15,23,42,.14),0 0 0 1px rgba(255,255,255,.9) inset;
+  background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px;
+  box-shadow:var(--card-shadow);
   position:relative;overflow:hidden;
   animation:cardRise .8s ease-out both;
 }
@@ -274,18 +415,18 @@ a,button{touch-action:manipulation;-webkit-tap-highlight-color:rgba(37,99,235,.1
 }
 .hc-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:20px}
 .hc-kicker{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--subtle)}
-.hc-role{font-size:19px;font-weight:750;color:var(--ink);margin:4px 0 2px;letter-spacing:-.02em}
+.hc-role{font-size:19px;font-weight:700;color:var(--ink);margin:4px 0 2px;letter-spacing:-.02em}
 .hc-org{font-size:13.5px;font-weight:600;color:var(--blue)}
 .hc-badge{
   flex-shrink:0;padding:5px 10px;border-radius:999px;font-size:11px;font-weight:700;
-  background:#eff6ff;color:#1d4ed8;border:1px solid #bfdbfe;
+  background:var(--tint-blue-bg);color:var(--tint-blue-fg);border:1px solid var(--tint-blue-bd);
 }
 .hc-stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}
 .hc-metric{
   padding:15px 16px;border-radius:16px;background:var(--surface);border:1px solid var(--line);
   transition:border-color .25s,transform .25s;
 }
-.hc-metric:hover{border-color:#93c5fd;transform:translateY(-2px)}
+.hc-metric:hover{border-color:var(--blue);transform:translateY(-2px)}
 .hc-metric b{
   display:block;font-size:26px;line-height:1.1;letter-spacing:-.03em;font-variant-numeric:tabular-nums;
   color:var(--ink);
@@ -310,7 +451,7 @@ a,button{touch-action:manipulation;-webkit-tap-highlight-color:rgba(37,99,235,.1
 /* Sections */
 section{padding:92px 0;position:relative;scroll-margin-top:76px}
 .band-surface{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.section-head{margin-bottom:44px}
+.section-head{margin-bottom:36px}
 .section-head h2{
   font-size:clamp(30px,3.8vw,46px);letter-spacing:-.035em;line-height:1.12;
   margin:12px 0 14px;color:var(--ink);font-weight:800;
@@ -320,11 +461,11 @@ section{padding:92px 0;position:relative;scroll-margin-top:76px}
 /* About Stats */
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .stat{
-  border:1px solid var(--line);border-radius:18px;background:#fff;
+  border:1px solid var(--line);border-radius:18px;background:var(--card);
   padding:24px 22px;box-shadow:var(--shadow-sm);
   transition:transform .28s,border-color .28s,box-shadow .28s;
 }
-.stat:hover{transform:translateY(-4px);border-color:#93c5fd;box-shadow:var(--shadow-md)}
+.stat:hover{transform:translateY(-4px);border-color:var(--blue);box-shadow:var(--shadow-md)}
 .stat b{
   display:block;font-size:34px;line-height:1.1;letter-spacing:-.04em;
   font-variant-numeric:tabular-nums;
@@ -334,43 +475,54 @@ section{padding:92px 0;position:relative;scroll-margin-top:76px}
 .stat span{display:block;color:var(--ink-2);font-size:13.5px;font-weight:600;margin-top:8px}
 .stat small{display:block;color:var(--subtle);font-size:12px;margin-top:3px}
 .summary-strip{
-  margin-top:20px;padding:18px 22px;border-radius:16px;background:#fff;border:1px solid var(--line);
+  margin-top:20px;padding:18px 22px;border-radius:16px;background:var(--card);border:1px solid var(--line);
   display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;
   font-size:13.5px;color:var(--ink-2);
 }
 .summary-badges{display:flex;flex-wrap:wrap;gap:8px}
 .pill-tag{
   display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:999px;
-  font-size:12px;font-weight:600;background:#eff6ff;color:#1e40af;border:1px solid #dbeafe;
+  font-size:12px;font-weight:600;background:var(--tint-blue-bg);color:var(--tint-blue-fg);border:1px solid var(--tint-blue-bd);
 }
-.pill-tag.green{background:#ecfdf5;color:#065f46;border-color:#a7f3d0}
-.pill-tag.cyan{background:#ecfeff;color:#155e75;border-color:#a5f3fc}
+.pill-tag.green{background:var(--tint-green-bg);color:var(--tint-green-fg);border-color:var(--tint-green-bd)}
+.pill-tag.cyan{background:var(--tint-cyan-bg);color:var(--tint-cyan-fg);border-color:var(--tint-cyan-bd)}
 
-/* Competency Cards */
+/* Competency Filter & Cards */
+.filter-bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.filter-pill{
+  padding:8px 15px;border-radius:999px;font-size:12.5px;font-weight:600;
+  background:var(--surface);color:var(--ink-2);border:1px solid var(--line);
+  transition:border-color .2s,background-color .2s,color .2s;
+}
+.filter-pill:hover{border-color:var(--blue);color:var(--blue)}
+.filter-pill.active{
+  background:var(--tint-blue-bg);color:var(--tint-blue-fg);border-color:var(--tint-blue-bd);
+}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .card{
-  border:1px solid var(--line);border-radius:20px;background:#fff;
+  border:1px solid var(--line);border-radius:20px;background:var(--card);
   padding:26px;box-shadow:var(--shadow-sm);
-  transition:transform .28s,border-color .28s,box-shadow .28s;
+  transition:transform .28s,border-color .28s,box-shadow .28s,opacity .25s;
   display:flex;flex-direction:column;
 }
-.card:hover{transform:translateY(-5px);border-color:#93c5fd;box-shadow:var(--shadow-md)}
+.card:hover{transform:translateY(-5px);border-color:var(--blue);box-shadow:var(--shadow-md)}
+.card.is-hidden{display:none}
 .icon-box{
   width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
   margin-bottom:18px;flex-shrink:0;transition:transform .28s ease;
 }
 .card:hover .icon-box{transform:scale(1.06)}
-.icon-blue{background:#eff6ff;color:var(--blue);border:1px solid #dbeafe}
-.icon-emerald{background:#ecfdf5;color:var(--emerald);border:1px solid #a7f3d0}
-.icon-indigo{background:#eef2ff;color:var(--indigo);border:1px solid #c7d2fe}
-.icon-cyan{background:#ecfeff;color:var(--cyan);border:1px solid #a5f3fc}
-.icon-amber{background:#fffbeb;color:var(--amber);border:1px solid #fde68a}
-.icon-violet{background:#f5f3ff;color:var(--violet);border:1px solid #ddd6fe}
+.icon-blue{background:var(--tint-blue-bg);color:var(--blue);border:1px solid var(--tint-blue-bd)}
+.icon-emerald{background:var(--tint-green-bg);color:var(--emerald);border:1px solid var(--tint-green-bd)}
+.icon-indigo{background:var(--tint-indigo-bg);color:var(--indigo);border:1px solid var(--tint-indigo-bd)}
+.icon-cyan{background:var(--tint-cyan-bg);color:var(--cyan);border:1px solid var(--tint-cyan-bd)}
+.icon-amber{background:var(--tint-amber-bg);color:var(--amber);border:1px solid var(--tint-amber-bd)}
+.icon-violet{background:var(--tint-violet-bg);color:var(--violet);border:1px solid var(--tint-violet-bd)}
 .card h3{margin:0 0 10px;font-size:18.5px;color:var(--ink);letter-spacing:-.02em}
 .card p{color:var(--muted);font-size:14px;margin:0 0 16px}
 .tag-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
 .mini-tag{
-  font-size:11.5px;font-weight:550;padding:4px 9px;border-radius:7px;
+  font-size:11.5px;font-weight:500;padding:4px 9px;border-radius:7px;
   background:var(--surface);color:var(--ink-2);border:1px solid var(--line);
 }
 
@@ -408,7 +560,7 @@ section{padding:92px 0;position:relative;scroll-margin-top:76px}
   border:1px solid rgba(255,255,255,.16);
   background:rgba(255,255,255,.07);
   backdrop-filter:blur(10px);
-  transition:transform .25s ease,border-color .25s ease,background .25s ease;
+  transition:transform .25s ease,border-color .25s ease,background-color .25s ease;
 }
 .edge-card:hover{
   transform:translateY(-3px);
@@ -419,31 +571,31 @@ section{padding:92px 0;position:relative;scroll-margin-top:76px}
 .edge-card p{font-size:13.5px;color:#cbd5e1;margin:0;line-height:1.55}
 
 /* Experience Timeline */
-.timeline{position:relative;padding-left:34px;border-left:2px solid #cbd5e1;display:grid;gap:26px}
+.timeline{position:relative;padding-left:34px;border-left:2px solid var(--line-strong);display:grid;gap:26px}
 .exp-card{
-  position:relative;background:#fff;border:1px solid var(--line);border-radius:22px;
+  position:relative;background:var(--card);border:1px solid var(--line);border-radius:22px;
   padding:28px;box-shadow:var(--shadow-sm);
   transition:border-color .25s,box-shadow .25s;
 }
-.exp-card:hover{border-color:#93c5fd;box-shadow:var(--shadow-md)}
+.exp-card:hover{border-color:var(--blue);box-shadow:var(--shadow-md)}
 .exp-card::before{
   content:"";position:absolute;left:-43px;top:30px;width:14px;height:14px;border-radius:50%;
   background:linear-gradient(135deg,var(--blue),var(--cyan));
-  border:3px solid #fff;box-shadow:0 0 0 3px rgba(37,99,235,.2);
+  border:3px solid var(--card);box-shadow:0 0 0 3px rgba(37,99,235,.2);
 }
 .exp-card.current::before{
   background:var(--emerald);box-shadow:0 0 0 4px rgba(5,150,105,.22);
 }
 .exp-head{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:14px}
-.exp-org{font-size:12px;font-weight:750;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+.exp-org{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
 .exp-card.current .exp-org{color:var(--emerald)}
 .exp-title{font-size:22px;font-weight:800;margin:4px 0 2px;color:var(--ink);letter-spacing:-.025em}
-.exp-sub{font-size:14px;color:var(--muted);font-weight:550}
+.exp-sub{font-size:14px;color:var(--muted);font-weight:500}
 .exp-time{
   display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;
   font-size:12px;font-weight:700;background:var(--surface);color:var(--ink-2);border:1px solid var(--line);
 }
-.exp-time.live{background:#ecfdf5;color:#065f46;border-color:#a7f3d0}
+.exp-time.live{background:var(--tint-green-bg);color:var(--tint-green-fg);border-color:var(--tint-green-bd)}
 .role-ladder{
   display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 18px;padding:12px 14px;
   border-radius:14px;background:var(--surface);border:1px solid var(--line);
@@ -453,69 +605,106 @@ section{padding:92px 0;position:relative;scroll-margin-top:76px}
 .exp-list{margin:12px 0 0;padding-left:18px;color:var(--ink-2);font-size:14.2px}
 .exp-list li{margin:7px 0}
 .exp-list strong{color:var(--ink)}
-.exp-pillars{
-  display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:16px;
-}
-.pillar{
-  padding:16px;border-radius:14px;background:var(--surface);border:1px solid var(--line);
-}
+.exp-pillars{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:16px}
+.pillar{padding:16px;border-radius:14px;background:var(--surface);border:1px solid var(--line)}
 .pillar h4{margin:0 0 6px;font-size:14px;color:var(--ink);display:flex;align-items:center;gap:7px}
 .pillar p{margin:0;font-size:13.2px;color:var(--muted);line-height:1.55}
 
 /* Initiatives / Projects */
 .projects-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
 .project-card{
-  border:1px solid var(--line);border-radius:20px;background:#fff;padding:26px;
+  border:1px solid var(--line);border-radius:20px;background:var(--card);padding:26px;
   box-shadow:var(--shadow-sm);display:flex;flex-direction:column;
   transition:transform .28s,border-color .28s,box-shadow .28s;
 }
-.project-card:hover{transform:translateY(-4px);border-color:#93c5fd;box-shadow:var(--shadow-md)}
-.project-meta{
-  display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px;
-}
+.project-card:hover{transform:translateY(-4px);border-color:var(--blue);box-shadow:var(--shadow-md)}
+.project-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
 .project-type{
   font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
-  color:var(--indigo);background:#eef2ff;border:1px solid #c7d2fe;padding:4px 10px;border-radius:999px;
+  color:var(--tint-indigo-fg);background:var(--tint-indigo-bg);border:1px solid var(--tint-indigo-bd);
+  padding:4px 10px;border-radius:999px;
 }
 .project-date{font-size:12px;color:var(--subtle);font-weight:600}
 .project-card h3{margin:0 0 8px;font-size:19px;color:var(--ink);letter-spacing:-.02em}
-.project-card p{margin:0 0 16px;font-size:14px;color:var(--muted)}
+.project-card p{margin:0 0 14px;font-size:14px;color:var(--muted)}
+.case-outcome{
+  margin:0 0 16px;padding:10px 12px;border-radius:11px;
+  background:var(--surface);border:1px solid var(--line);
+  font-size:12.8px;color:var(--ink-2);
+}
+.case-outcome strong{color:var(--ink)}
+.project-foot{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:6px;
+}
+.case-trigger{
+  display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;
+  font-size:12.5px;font-weight:600;
+  background:var(--tint-blue-bg);color:var(--tint-blue-fg);border:1px solid var(--tint-blue-bd);
+  transition:transform .2s,box-shadow .2s;
+}
+.case-trigger:hover{transform:translateY(-1px);box-shadow:var(--shadow-sm)}
+
+/* Modal Dialog */
+.modal-backdrop{
+  position:fixed;inset:0;z-index:50;padding:20px;
+  display:none;align-items:center;justify-content:center;
+  background:rgba(15,23,42,.58);backdrop-filter:blur(6px);
+}
+.modal-backdrop.open{display:flex}
+.modal-panel{
+  width:min(640px,100%);max-height:88vh;overflow-y:auto;
+  background:var(--card);color:var(--ink);
+  border:1px solid var(--line);border-radius:24px;padding:28px;
+  box-shadow:0 28px 64px -20px rgba(2,6,23,.45);
+  position:relative;
+}
+.modal-top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:14px}
+.modal-close{
+  width:38px;height:38px;border-radius:10px;border:1px solid var(--line-strong);
+  background:var(--surface);color:var(--ink);display:grid;place-items:center;font-size:18px;flex-shrink:0;
+}
+.modal-close:hover{border-color:var(--blue);color:var(--blue)}
+.modal-title{margin:8px 0 4px;font-size:23px;letter-spacing:-.025em;color:var(--ink)}
+.modal-sub{font-size:13.5px;color:var(--blue);font-weight:600;margin-bottom:18px}
+.modal-block{margin-bottom:16px}
+.modal-block h4{margin:0 0 6px;font-size:12.5px;text-transform:uppercase;letter-spacing:.1em;color:var(--subtle)}
+.modal-block p{margin:0;font-size:14.2px;color:var(--ink-2)}
+.modal-block ul{margin:6px 0 0;padding-left:18px;font-size:14px;color:var(--ink-2)}
+.modal-block li{margin:6px 0}
 
 /* Skills, Education & Languages */
 .skill-groups{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
 .skill-group{
-  background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:var(--shadow-sm);
+  background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:var(--shadow-sm);
   transition:border-color .25s,box-shadow .25s;
 }
-.skill-group:hover{border-color:#93c5fd;box-shadow:var(--shadow-md)}
-.skill-group h3{
-  margin:0 0 14px;font-size:16px;color:var(--ink);display:flex;align-items:center;gap:10px;
-}
+.skill-group:hover{border-color:var(--blue);box-shadow:var(--shadow-md)}
+.skill-group h3{margin:0 0 14px;font-size:16px;color:var(--ink);display:flex;align-items:center;gap:10px}
 .dot-badge{width:10px;height:10px;border-radius:50%;display:inline-block}
 .tools{display:flex;flex-wrap:wrap;gap:8px}
 .tool{
   border:1px solid var(--line);background:var(--surface);border-radius:999px;
-  padding:8px 14px;color:var(--ink-2);font-size:13px;font-weight:550;
-  transition:border-color .2s,background .2s,transform .2s,color .2s;
+  padding:8px 14px;color:var(--ink-2);font-size:13px;font-weight:500;
+  transition:border-color .2s,background-color .2s,transform .2s,color .2s;
 }
-.tool:hover{border-color:var(--blue);background:#eff6ff;color:#1d4ed8;transform:translateY(-2px)}
+.tool:hover{border-color:var(--blue);background:var(--tint-blue-bg);color:var(--tint-blue-fg);transform:translateY(-2px)}
 
 .foundation-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
 .edu-card{
-  background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:var(--shadow-sm);
+  background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:var(--shadow-sm);
   transition:transform .25s,border-color .25s,box-shadow .25s;
 }
-.edu-card:hover{transform:translateY(-3px);border-color:#93c5fd;box-shadow:var(--shadow-md)}
+.edu-card:hover{transform:translateY(-3px);border-color:var(--blue);box-shadow:var(--shadow-md)}
 .edu-year{font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
 .edu-card h3{margin:8px 0 6px;font-size:18px;color:var(--ink)}
 .edu-card p{margin:0;font-size:14px;color:var(--muted)}
 .gpa-badge{
   display:inline-block;margin-top:12px;padding:4px 10px;border-radius:999px;
-  font-size:12px;font-weight:700;background:#eff6ff;color:#1d4ed8;border:1px solid #dbeafe;
+  font-size:12px;font-weight:700;background:var(--tint-blue-bg);color:var(--tint-blue-fg);border:1px solid var(--tint-blue-bd);
 }
 
 .lang-panel{
-  margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;
+  margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;
   box-shadow:var(--shadow-sm);
 }
 .lang-panel h3{margin:0 0 16px;font-size:17px;color:var(--ink)}
@@ -524,7 +713,7 @@ section{padding:92px 0;position:relative;scroll-margin-top:76px}
 .lang-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:8px}
 .lang-top strong{font-size:14.5px;color:var(--ink)}
 .lang-top span{font-size:12px;font-weight:600;color:var(--blue)}
-.lang-bar{height:6px;border-radius:99px;background:#e2e8f0;overflow:hidden}
+.lang-bar{height:6px;border-radius:99px;background:var(--line);overflow:hidden}
 .lang-fill{
   height:100%;border-radius:99px;
   background:linear-gradient(90deg,var(--blue),var(--cyan));
@@ -539,7 +728,7 @@ section{padding:92px 0;position:relative;scroll-margin-top:76px}
   background:
     radial-gradient(ellipse at 90% 10%,rgba(37,99,235,.08),transparent 55%),
     radial-gradient(ellipse at 10% 90%,rgba(8,145,178,.07),transparent 50%),
-    #ffffff;
+    var(--card);
   box-shadow:var(--shadow-md);
   display:flex;align-items:center;justify-content:space-between;gap:28px;
 }
@@ -552,38 +741,33 @@ section{padding:92px 0;position:relative;scroll-margin-top:76px}
 .contact-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
 .pro-tag{
   display:inline-flex;align-items:center;gap:7px;
-  padding:5px 12px;border-radius:999px;
-  font-size:12px;font-weight:650;
-  background:#eff6ff;color:#1d4ed8;border:1px solid #bfdbfe;
+  padding:5px 12px;border-radius:999px;font-size:12px;font-weight:600;
+  background:var(--tint-blue-bg);color:var(--tint-blue-fg);border:1px solid var(--tint-blue-bd);
 }
-.pro-tag.emerald{background:#ecfdf5;color:#065f46;border-color:#a7f3d0}
+.pro-tag.emerald{background:var(--tint-green-bg);color:var(--tint-green-fg);border-color:var(--tint-green-bd)}
 .pro-tag.slate{background:var(--surface);color:var(--ink-2);border-color:var(--line)}
 .pro-dot{width:7px;height:7px;border-radius:50%;background:var(--emerald)}
 .contact-details{display:flex;flex-wrap:wrap;gap:14px 24px;font-size:14px;color:var(--ink-2)}
 .contact-details a{color:var(--blue);font-weight:600;display:inline-flex;align-items:center;gap:5px}
 .contact-details a:hover{text-decoration:underline}
-.contact-actions{
-  display:grid;grid-template-columns:repeat(2,max-content);gap:11px;flex-shrink:0;
-}
-.btn.call-btn{
-  border-color:#a7f3d0;background:#ecfdf5;color:#065f46;
-}
-.btn.call-btn:hover{border-color:var(--emerald);background:#d1fae5;box-shadow:0 10px 24px -10px rgba(5,150,105,.28)}
+.contact-actions{display:grid;grid-template-columns:repeat(2,minmax(168px,max-content));gap:11px;flex-shrink:0}
+.btn.call-btn{border-color:var(--tint-green-bd);background:var(--tint-green-bg);color:var(--tint-green-fg)}
+.btn.call-btn:hover{border-color:var(--emerald);box-shadow:0 10px 24px -10px rgba(5,150,105,.28)}
 .call-icon{
   width:24px;height:24px;border-radius:999px;display:grid;place-items:center;
   background:var(--emerald);color:#fff;flex-shrink:0;
 }
 .call-tag{
   font-size:10.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;
-  padding:2px 7px;border-radius:999px;background:#ffffff;color:#065f46;border:1px solid #a7f3d0;
+  padding:2px 7px;border-radius:999px;background:var(--card);color:var(--tint-green-fg);border:1px solid var(--tint-green-bd);
 }
 .copy-feedback{
-  display:inline-block;margin-top:10px;font-size:12.5px;font-weight:650;color:var(--emerald);min-height:18px;
+  display:inline-block;margin-top:10px;font-size:12.5px;font-weight:600;color:var(--emerald);min-height:18px;
 }
 
 /* Footer */
 .footer{
-  padding:28px 84px 28px 0;
+  padding:28px 0 calc(76px + env(safe-area-inset-bottom,0px));
   color:var(--subtle);font-size:13px;border-top:1px solid var(--line);background:var(--surface);
 }
 .footer-inner{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
@@ -593,7 +777,7 @@ section{padding:92px 0;position:relative;scroll-margin-top:76px}
 .reveal.visible{opacity:1;transform:none}
 .backtop{
   position:fixed;right:calc(20px + env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:25;
-  border:1px solid var(--line-strong);background:#fff;color:var(--ink);
+  border:1px solid var(--line-strong);background:var(--card);color:var(--ink);
   border-radius:50%;width:44px;height:44px;display:grid;place-items:center;
   box-shadow:var(--shadow-md);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s,border-color .2s;
 }
@@ -617,7 +801,7 @@ section{padding:92px 0;position:relative;scroll-margin-top:76px}
 @media(max-width:720px){
   .navlinks{
     display:none;position:absolute;top:calc(74px + env(safe-area-inset-top,0px));left:0;right:0;padding:14px 5% 18px;
-    background:#ffffff;flex-direction:column;align-items:stretch;gap:4px;
+    background:var(--card);flex-direction:column;align-items:stretch;gap:4px;
     border-bottom:1px solid var(--line);box-shadow:var(--shadow-md);
   }
   .navlinks a{width:100%;padding:11px 6px;font-size:15px;border-radius:10px}
@@ -655,9 +839,48 @@ section{padding:92px 0;position:relative;scroll-margin-top:76px}
   .lang-fill{transform:scaleX(1)}
   .cursor-glow,.cursor-dot{display:none!important}
 }
+
+/* Print / Save as Resume PDF */
+@media print{
+  :root,[data-theme="dark"]{
+    --bg:#ffffff!important;--surface:#f8fafc!important;--surface-alt:#f1f5f9!important;--card:#ffffff!important;
+    --ink:#0f172a!important;--ink-2:#1e293b!important;--muted:#334155!important;--subtle:#475569!important;
+    --line:#cbd5e1!important;--line-strong:#94a3b8!important;
+  }
+  @page{margin:12mm 14mm;size:A4}
+  body{background:#fff!important;color:#0f172a!important;font-size:10.5pt;line-height:1.45}
+  .topbar,.progress,.backtop,.cursor-glow,.cursor-dot,.ambient-orb,.hero-actions,.contact-actions,.filter-bar,.case-trigger,.modal-backdrop,.skip-link{
+    display:none!important;
+  }
+  .print-resume-header{
+    display:flex!important;justify-content:space-between;align-items:flex-end;gap:16px;
+    padding:0 0 12px;margin:0 auto 14px;width:min(1180px,96%);
+    border-bottom:2px solid #0f172a;
+  }
+  .print-resume-header h1{margin:0;font-size:20pt;letter-spacing:-.02em;color:#0f172a}
+  .print-resume-header .pr-role{font-size:11pt;font-weight:700;color:#2563eb;margin-top:2px}
+  .print-resume-header .pr-meta{text-align:right;font-size:9pt;color:#334155;line-height:1.5}
+  .wrap{width:96%}
+  section{padding:16px 0!important;border:0!important;background:#fff!important}
+  .band-surface{background:#fff!important}
+  .hero{min-height:auto!important;padding:6px 0 16px!important;background:#fff!important}
+  .hero::before{display:none!important}
+  .hero-grid{grid-template-columns:1.15fr .85fr;gap:18px}
+  .hero h1{font-size:24pt!important;margin:6px 0 10px}
+  .hero h1 .grad{-webkit-text-fill-color:#1d4ed8!important;color:#1d4ed8!important}
+  .reveal{opacity:1!important;transform:none!important}
+  .lang-fill{transform:scaleX(1)!important}
+  .edge-panel{background:#0f172a!important;color:#fff!important;padding:20px!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .stat,.card,.exp-card,.project-card,.edu-card,.skill-group,.lang-panel,.hero-card,.contact-box{
+    box-shadow:none!important;break-inside:avoid;page-break-inside:avoid;
+  }
+  .card.is-hidden{display:flex!important}
+  .footer{padding:12px 0!important;background:#fff!important}
+}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
 <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
 <div class="progress" id="progress" aria-hidden="true"></div>
@@ -677,11 +900,30 @@ section{padding:92px 0;position:relative;scroll-margin-top:76px}
       <a href="#tools">Skills</a>
       <a href="#contact">Contact</a>
     </nav>
-    <button class="menu" id="menu" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navlinks">☰</button>
+    <div class="nav-actions">
+      <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Toggle light or dark theme">
+        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      </button>
+      <button class="menu" id="menu" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navlinks">☰</button>
+    </div>
   </div>
 </header>
 
-<main>
+<main id="main-content">
+  <!-- Print-only Resume Header -->
+  <div class="print-resume-header" aria-hidden="true">
+    <div>
+      <h1>Jack Bahadur Rana</h1>
+      <div class="pr-role">Asst. Manager – HR &amp; Admin · Apollo Supply Chain</div>
+    </div>
+    <div class="pr-meta">
+      <div>Chennai, Tamil Nadu, India</div>
+      <div>ranagms37@gmail.com · +91 81240 03585</div>
+      <div>linkedin.com/in/jack-rana</div>
+    </div>
+  </div>
+
   <!-- Hero -->
   <section class="hero" id="home">
     <div class="ambient-orb orb-1" aria-hidden="true"></div>
@@ -696,6 +938,10 @@ section{padding:92px 0;position:relative;scroll-margin-top:76px}
         </p>
         <div class="hero-actions">
           <a class="btn primary" href="#experience">Explore Career Journey <span aria-hidden="true">↗</span></a>
+          <button class="btn" id="heroPrintBtn" type="button">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+            Save / Print Resume PDF
+          </button>
           <a class="btn" href="#contact">Connect With Me</a>
         </div>
         <div class="hero-meta">
@@ -812,8 +1058,15 @@ section{padding:92px 0;position:relative;scroll-margin-top:76px}
         <p>Full-spectrum capability across payroll processing, statutory labour compliance, HR operations, systems standardisation, and plant EHS &amp; safety administration.</p>
       </div>
 
-      <div class="cards">
-        <article class="card glow-surface">
+      <div class="filter-bar" role="group" aria-label="Filter competencies by domain">
+        <button class="filter-pill active" type="button" data-filter="all" aria-pressed="true">All Pillars (6)</button>
+        <button class="filter-pill" type="button" data-filter="payroll" aria-pressed="false">Payroll &amp; Compliance</button>
+        <button class="filter-pill" type="button" data-filter="workforce" aria-pressed="false">HR &amp; Workforce</button>
+        <button class="filter-pill" type="button" data-filter="systems" aria-pressed="false">Systems &amp; Plant Admin</button>
+      </div>
+
+      <div class="cards" id="competencyGrid">
+        <article class="card glow-surface" data-category="payroll">
           <div class="icon-box icon-blue" aria-hidden="true">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
           </div>
@@ -830,7 +1083,7 @@ section{padding:92px 0;position:relative;scroll-margin-top:76px}
           </div>
         </article>
 
-        <article class="card glow-surface">
+        <article class="card glow-surface" data-category="payroll">
           <div class="icon-box icon-emerald" aria-hidden="true">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
           </div>
@@ -848,7 +1101,7 @@ section{padding:92px 0;position:relative;scroll-margin-top:76px}
           </div>
         </article>
 
-        <article class="card glow-surface">
+        <article class="card glow-surface" data-category="workforce">
           <div class="icon-box icon-indigo" aria-hidden="true">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
           </div>
@@ -865,7 +1118,7 @@ section{padding:92px 0;position:relative;scroll-margin-top:76px}
           </div>
         </article>
 
-        <article class="card glow-surface">
+        <article class="card glow-surface" data-category="systems">
           <div class="icon-box icon-cyan" aria-hidden="true">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
           </div>
@@ -880,7 +1133,7 @@ section{padding:92px 0;position:relative;scroll-margin-top:76px}
           </div>
         </article>
 
-        <article class="card glow-surface">
+        <article class="card glow-surface" data-category="systems">
           <div class="icon-box icon-amber" aria-hidden="true">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9v.01"/><path d="M9 12v.01"/><path d="M9 15v.01"/></svg>
           </div>
@@ -896,7 +1149,7 @@ section{padding:92px 0;position:relative;scroll-margin-top:76px}
           </div>
         </article>
 
-        <article class="card glow-surface">
+        <article class="card glow-surface" data-category="workforce">
           <div class="icon-box icon-violet" aria-hidden="true">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
           </div>
@@ -966,10 +1219,10 @@ section{padding:92px 0;position:relative;scroll-margin-top:76px}
             <span class="exp-time live">● Dec 2026 – Present</span>
           </div>
           <ul class="exp-list">
-            <li><strong>HR &amp; Workforce Operations:</strong> Manage day-to-day HR operations, casual labour requirements, manpower deployment, and attendance.</li>
-            <li><strong>Multi-Tier Recruitment:</strong> Recruit Casual Labour (CL), Technicians, Team Leaders, and Executives.</li>
-            <li><strong>Safety Training:</strong> Conduct structured safety training for contract and casual workers.</li>
-            <li><strong>Compliance &amp; Safety Audits:</strong> Audit contractor statutory compliance records and safety practices; track corrective actions to closure.</li>
+            <li><strong>HR &amp; Workforce Operations:</strong> Manage day-to-day HR operations, casual labour requirements, manpower deployment, and attendance tracking.</li>
+            <li><strong>Multi-Tier Recruitment:</strong> Source and onboard Casual Labour (CL), Technicians, Team Leaders, and Executives aligned with site demand.</li>
+            <li><strong>Safety Training:</strong> Deliver structured safety inductions and ongoing training for contract and casual workers.</li>
+            <li><strong>Compliance &amp; Safety Audits:</strong> Audit contractor statutory compliance records and floor safety practices; drive corrective actions through to verified closure.</li>
           </ul>
         </article>
 
@@ -993,27 +1246,27 @@ section{padding:92px 0;position:relative;scroll-margin-top:76px}
           <div class="exp-pillars">
             <div class="pillar">
               <h4>Payroll &amp; Monthly Reconciliation (300+ Staff)</h4>
-              <p>Ran end-to-end payroll for 300+ employees covering salary calculation, deductions, PF, ESIC, Professional Tax, incentives, overtime, and leave encashment, with monthly reconciliation and discrepancy resolution.</p>
+              <p>Ran end-to-end monthly payroll for 300+ employees covering salary calculation, statutory deductions, PF, ESIC, Professional Tax, incentives, overtime, and leave encashment with discrepancy reconciliation.</p>
             </div>
             <div class="pillar">
               <h4>Benefits, Settlements &amp; Reimbursements</h4>
-              <p>Processed Bonus, Gratuity, HRA, LTA, Superannuation, and Full &amp; Final settlements; verified reimbursement claims and petty cash against policy and supporting documents.</p>
+              <p>Processed Bonus, Gratuity, HRA, LTA, Superannuation, and Full &amp; Final settlements; audited reimbursement claims and petty cash against policy and vouchers.</p>
             </div>
             <div class="pillar">
               <h4>Statutory Compliance &amp; Zero-Deviation Audits</h4>
-              <p>Maintained PF, ESIC, ECR, and TRRN filings and statutory registers (Wage Register, Muster Roll, Attendance, Leave, Grievance, Training)—achieving zero non-compliance in internal and statutory audits.</p>
+              <p>Managed PF, ESIC, ECR, and TRRN filings plus statutory registers (Wage Register, Muster Roll, Attendance, Leave, Grievance, Training)—achieving zero non-compliance in internal and statutory audits.</p>
             </div>
             <div class="pillar">
               <h4>HRONE HRMS &amp; New Plant Set-up</h4>
-              <p>Led HRONE Payroll implementation (master data, migration, configuration, attendance integration, user training) and standardised branch-wise, shift-wise, and monthly payroll. Planned and executed new plant HR/admin set-up: manpower plan, policies, SOPs, payroll/attendance procedures, security, housekeeping, 5S, and safety &amp; fire protocols.</p>
+              <p>Led HRONE Payroll rollout (master data, migration, configuration, attendance integration, user training) and standardised branch-wise, shift-wise payroll. Executed new plant HR/admin set-up: manpower plan, policies, SOPs, security, housekeeping, 5S, and safety &amp; fire protocols.</p>
             </div>
             <div class="pillar">
               <h4>Recruitment, KRA/KPI &amp; Multi-Site Records</h4>
-              <p>Owned full-cycle recruitment (requisitions, JDs, sourcing, interviews, BGV, offers, onboarding); designed KRAs/KPIs across departments and coordinated appraisal cycles; managed attendance, leave, shift scheduling, and employee records across multiple locations while validating payroll inputs.</p>
+              <p>Owned full-cycle recruitment (requisitions, JDs, sourcing, interviews, BGV, offers, onboarding); structured departmental KRAs/KPIs and appraisal cycles; maintained attendance, leave, and shift schedules across sites.</p>
             </div>
             <div class="pillar">
               <h4>Contractors, Plant Admin &amp; MIS Documentation</h4>
-              <p>Verified contractor invoices and statutory documents (GST, TDS, PF, ESIC, P-Tax) for vendor payments; oversaw security, housekeeping, transport, accommodation, travel, CUG plans, procurement, facility upkeep, events, RGP/NRGP, POs, Delivery Challans, GRN, Work Orders, and scrap docs. Built HR MIS, payroll/manpower/C&amp;B statements, dashboards, and accessible HR SOPs.</p>
+              <p>Verified contractor bills and statutory proofs (GST, TDS, PF, ESIC, P-Tax); handled security, housekeeping, transport, travel, CUG plans, procurement, RGP/NRGP, POs, Delivery Challans, GRN, Work Orders, scrap docs, and C&amp;B MIS dashboards.</p>
             </div>
           </div>
         </article>
@@ -1029,7 +1282,7 @@ section{padding:92px 0;position:relative;scroll-margin-top:76px}
             <span class="exp-time">Dec 2021 – Jan 2024</span>
           </div>
           <ul class="exp-list">
-            <li><strong>Contract Workforce Compliance:</strong> Managed PF and ESIC registration, monthly contributions, and contractor compliance for a large contract workforce.</li>
+            <li><strong>Contract Workforce Compliance:</strong> Managed PF and ESIC registration, monthly contributions, and statutory compliance for a large contract workforce.</li>
             <li><strong>Biometric &amp; Muster Rolls:</strong> Maintained muster rolls, contractor employee records, and biometric attendance reconciliation across <strong>ESSL</strong> and <strong>Savior</strong> systems.</li>
             <li><strong>Contractor Billing &amp; Vendors:</strong> Handled contractor billing, invoice verification, vendor coordination, and payment documentation.</li>
             <li><strong>Employee Lifecycle &amp; Queries:</strong> Supported recruitment, onboarding, appointment letters, benefits, exit formalities, Bonus distribution, and PF queries.</li>
@@ -1057,10 +1310,14 @@ section{padding:92px 0;position:relative;scroll-margin-top:76px}
           </div>
           <h3>New Plant HR &amp; Admin Set-up</h3>
           <p>Planned and executed greenfield HR and admin readiness—covering manpower planning, HR policies, SOPs, attendance &amp; payroll workflows, security, housekeeping, 5S, and safety &amp; fire protocols.</p>
-          <div class="tag-list">
-            <span class="mini-tag">Greenfield Set-up</span>
-            <span class="mini-tag">5S &amp; Fire Safety</span>
-            <span class="mini-tag">SOP Framework</span>
+          <div class="case-outcome"><strong>Outcome:</strong> Launch-ready greenfield HR governance, site security, 5S, and fire safety controls established from day one.</div>
+          <div class="project-foot">
+            <div class="tag-list">
+              <span class="mini-tag">Greenfield Set-up</span>
+              <span class="mini-tag">5S &amp; Fire Safety</span>
+              <span class="mini-tag">SOP Framework</span>
+            </div>
+            <button class="case-trigger" type="button" data-case="plant-setup">View Case Breakdown →</button>
           </div>
         </article>
 
@@ -1071,10 +1328,14 @@ section{padding:92px 0;position:relative;scroll-margin-top:76px}
           </div>
           <h3>HRONE Payroll &amp; HRMS Implementation</h3>
           <p>Led end-to-end HRONE rollout covering master data, migration, configuration, biometric attendance integration, and user training—standardising branch-wise, shift-wise, and monthly payroll processes.</p>
-          <div class="tag-list">
-            <span class="mini-tag">HRONE Payroll</span>
-            <span class="mini-tag">Data Migration</span>
-            <span class="mini-tag">Shift Standardisation</span>
+          <div class="case-outcome"><strong>Outcome:</strong> Unified multi-site, multi-shift payroll workflow across 300+ employees with zero audit non-compliance.</div>
+          <div class="project-foot">
+            <div class="tag-list">
+              <span class="mini-tag">HRONE Payroll</span>
+              <span class="mini-tag">Data Migration</span>
+              <span class="mini-tag">Shift Standardisation</span>
+            </div>
+            <button class="case-trigger" type="button" data-case="hrone-rollout">View Case Breakdown →</button>
           </div>
         </article>
 
@@ -1084,11 +1345,15 @@ section{padding:92px 0;position:relative;scroll-margin-top:76px}
             <span class="project-date">Apollo Supply Chain</span>
           </div>
           <h3>Casual Labour Safety &amp; Compliance Audits</h3>
-          <p>Conducted safety training for contract and casual workers while auditing contractor statutory compliance records and safety practices—tracking corrective actions through to closure.</p>
-          <div class="tag-list">
-            <span class="mini-tag">Safety Training</span>
-            <span class="mini-tag">Statutory Audits</span>
-            <span class="mini-tag">CAPA Closure</span>
+          <p>Conducted structured safety training for contract and casual workers while auditing contractor statutory compliance records and safety practices—tracking corrective actions through to closure.</p>
+          <div class="case-outcome"><strong>Outcome:</strong> Disciplined contractor compliance checks, workforce safety readiness, and verified CAPA closure tracking.</div>
+          <div class="project-foot">
+            <div class="tag-list">
+              <span class="mini-tag">Safety Training</span>
+              <span class="mini-tag">Statutory Audits</span>
+              <span class="mini-tag">CAPA Closure</span>
+            </div>
+            <button class="case-trigger" type="button" data-case="safety-audits">View Case Breakdown →</button>
           </div>
         </article>
 
@@ -1099,10 +1364,14 @@ section{padding:92px 0;position:relative;scroll-margin-top:76px}
           </div>
           <h3>Employee Job Satisfaction Level Analysis</h3>
           <p>Completed structured workforce research for the MBA in Human Resource Management at the University of Madras—evaluating job satisfaction drivers, engagement factors, and actionable retention insights.</p>
-          <div class="tag-list">
-            <span class="mini-tag">Workforce Research</span>
-            <span class="mini-tag">Engagement Analysis</span>
-            <span class="mini-tag">University of Madras</span>
+          <div class="case-outcome"><strong>Outcome:</strong> Applied research informing retention levers and structured feedback practices in industrial teams.</div>
+          <div class="project-foot">
+            <div class="tag-list">
+              <span class="mini-tag">Workforce Research</span>
+              <span class="mini-tag">Engagement Analysis</span>
+              <span class="mini-tag">University of Madras</span>
+            </div>
+            <button class="case-trigger" type="button" data-case="mba-research">View Case Breakdown →</button>
           </div>
         </article>
       </div>
@@ -1241,12 +1510,40 @@ section{padding:92px 0;position:relative;scroll-margin-top:76px}
             <span class="call-tag">Direct</span>
           </a>
           <button class="btn" id="copyEmailBtn" type="button">Copy Email</button>
+          <button class="btn" id="copyPhoneBtn" type="button">Copy Phone</button>
+          <button class="btn" id="downloadVcardBtn" type="button">Save Contact (.vcf)</button>
           <a class="btn" href="https://www.linkedin.com/in/jack-rana" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </div>
   </section>
 </main>
+
+<!-- Case Study Modal -->
+<div class="modal-backdrop" id="caseModal" role="dialog" aria-modal="true" aria-labelledby="caseModalTitle" aria-hidden="true">
+  <div class="modal-panel" tabindex="-1">
+    <div class="modal-top">
+      <div>
+        <span class="project-type" id="caseModalBadge">Case Breakdown</span>
+        <h3 class="modal-title" id="caseModalTitle"></h3>
+        <div class="modal-sub" id="caseModalSub"></div>
+      </div>
+      <button class="modal-close" id="caseModalClose" type="button" aria-label="Close case breakdown">✕</button>
+    </div>
+    <div class="modal-block">
+      <h4>Operational Scope</h4>
+      <p id="caseModalScope"></p>
+    </div>
+    <div class="modal-block">
+      <h4>Key Actions &amp; Controls</h4>
+      <ul id="caseModalActions"></ul>
+    </div>
+    <div class="modal-block">
+      <h4>Verified Outcome</h4>
+      <p id="caseModalOutcome"></p>
+    </div>
+  </div>
+</div>
 
 <footer class="footer">
   <div class="wrap footer-inner">
@@ -1269,13 +1566,71 @@ function setMenuOpen(open) {
   menu.setAttribute('aria-expanded', String(open));
 }
 
-menu.addEventListener('click', () => setMenuOpen(!nav.classList.contains('open')));
+menu.addEventListener('click', e => {
+  e.stopPropagation();
+  setMenuOpen(!nav.classList.contains('open'));
+});
 navAnchors.forEach(a => a.addEventListener('click', () => setMenuOpen(false)));
+document.addEventListener('click', e => {
+  if (nav.classList.contains('open') && !nav.contains(e.target) && !menu.contains(e.target)) {
+    setMenuOpen(false);
+  }
+});
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape' && nav.classList.contains('open')) {
     setMenuOpen(false);
     menu.focus();
   }
+});
+
+// Theme toggle (persisted in localStorage)
+const themeToggle = document.getElementById('themeToggle');
+const themeColorMeta = document.getElementById('themeColorMeta');
+
+function applyTheme(theme) {
+  const isDark = theme === 'dark';
+  if (isDark) {
+    document.documentElement.setAttribute('data-theme', 'dark');
+  } else {
+    document.documentElement.removeAttribute('data-theme');
+  }
+  if (themeToggle) {
+    themeToggle.setAttribute('aria-pressed', String(isDark));
+    themeToggle.setAttribute('aria-label', isDark ? 'Switch to light theme' : 'Switch to dark theme');
+  }
+  if (themeColorMeta) {
+    themeColorMeta.setAttribute('content', isDark ? '#08101f' : '#ffffff');
+  }
+  try {
+    localStorage.setItem('jack-rana-theme', isDark ? 'dark' : 'light');
+  } catch (e) {}
+}
+
+applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+if (themeToggle) {
+  themeToggle.addEventListener('click', () => {
+    const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    applyTheme(next);
+  });
+}
+
+// Competency filter pills
+const filterPills = Array.from(document.querySelectorAll('.filter-pill'));
+const competencyCards = Array.from(document.querySelectorAll('#competencyGrid .card'));
+
+filterPills.forEach(btn => {
+  btn.addEventListener('click', () => {
+    const filter = btn.dataset.filter;
+    filterPills.forEach(p => {
+      const active = p === btn;
+      p.classList.toggle('active', active);
+      p.setAttribute('aria-pressed', String(active));
+    });
+    competencyCards.forEach(card => {
+      const match = filter === 'all' || card.dataset.category === filter;
+      card.classList.toggle('is-hidden', !match);
+    });
+  });
 });
 
 // Reveal sections on scroll
@@ -1318,7 +1673,7 @@ if (statsEl && !prefersReducedMotion) {
         countObserver.disconnect();
       }
     });
-  }, { threshold: 0.3 });
+  }, { threshold: 0.2 });
   countObserver.observe(statsEl);
 }
 
@@ -1385,7 +1740,6 @@ if (canHover && !prefersReducedMotion && cursorGlow && cursorDot) {
     cursorDot.style.opacity = '0';
   });
 
-  // Card hover light sheen tracking
   document.querySelectorAll('.glow-surface').forEach(card => {
     card.addEventListener('pointermove', e => {
       const rect = card.getBoundingClientRect();
@@ -1403,16 +1757,28 @@ const sections = navAnchors
   .filter(Boolean);
 
 function onScroll() {
-  const max = document.documentElement.scrollHeight - window.innerHeight;
+  const docEl = document.documentElement;
+  const max = docEl.scrollHeight - window.innerHeight;
   progress.style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + '%';
   topBtn.classList.toggle('show', window.scrollY > 460);
 
   let currentId = '';
-  for (const sec of sections) {
-    if (window.scrollY >= sec.offsetTop - 130) currentId = sec.id;
+  if (max > 0 && window.innerHeight + window.scrollY >= docEl.scrollHeight - 4) {
+    currentId = sections[sections.length - 1]?.id || '';
+  } else {
+    for (const sec of sections) {
+      if (window.scrollY >= sec.offsetTop - 130) currentId = sec.id;
+    }
   }
+
   navAnchors.forEach(a => {
-    a.classList.toggle('active', a.getAttribute('href') === '#' + currentId);
+    const isActive = a.getAttribute('href') === '#' + currentId;
+    a.classList.toggle('active', isActive);
+    if (isActive) {
+      a.setAttribute('aria-current', 'location');
+    } else {
+      a.removeAttribute('aria-current');
+    }
   });
 }
 window.addEventListener('scroll', onScroll, { passive: true });
@@ -1421,20 +1787,197 @@ onScroll();
 topBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 document.getElementById('year').textContent = new Date().getFullYear();
 
-// Copy email helper
-const copyBtn = document.getElementById('copyEmailBtn');
+// Print / Save Resume PDF
+const heroPrintBtn = document.getElementById('heroPrintBtn');
+if (heroPrintBtn) {
+  heroPrintBtn.addEventListener('click', () => window.print());
+}
+
+// Copy email, copy phone & vCard download helpers
+const copyEmailBtn = document.getElementById('copyEmailBtn');
+const copyPhoneBtn = document.getElementById('copyPhoneBtn');
+const downloadVcardBtn = document.getElementById('downloadVcardBtn');
 const copyFeedback = document.getElementById('copyFeedback');
-if (copyBtn && copyFeedback) {
-  copyBtn.addEventListener('click', async () => {
+let feedbackTimer;
+
+function showContactStatus(msg) {
+  if (!copyFeedback) return;
+  copyFeedback.textContent = msg;
+  clearTimeout(feedbackTimer);
+  feedbackTimer = setTimeout(() => { copyFeedback.textContent = ''; }, 3200);
+}
+
+if (copyEmailBtn) {
+  copyEmailBtn.addEventListener('click', async () => {
     try {
       await navigator.clipboard.writeText('ranagms37@gmail.com');
-      copyFeedback.textContent = 'Email copied: ranagms37@gmail.com';
+      showContactStatus('Email copied: ranagms37@gmail.com');
     } catch {
-      copyFeedback.textContent = 'Email: ranagms37@gmail.com';
+      showContactStatus('Email: ranagms37@gmail.com');
     }
-    setTimeout(() => { copyFeedback.textContent = ''; }, 3000);
   });
 }
+
+if (copyPhoneBtn) {
+  copyPhoneBtn.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText('+91 81240 03585');
+      showContactStatus('Phone copied: +91 81240 03585');
+    } catch {
+      showContactStatus('Phone: +91 81240 03585');
+    }
+  });
+}
+
+if (downloadVcardBtn) {
+  downloadVcardBtn.addEventListener('click', () => {
+    const vcard = [
+      'BEGIN:VCARD',
+      'VERSION:3.0',
+      'N:Rana;Jack Bahadur;;;',
+      'FN:Jack Bahadur Rana',
+      'ORG:Apollo Supply Chain',
+      'TITLE:Asst. Manager - HR & Admin',
+      'TEL;TYPE=CELL,VOICE:+918124003585',
+      'EMAIL;TYPE=PREF,INTERNET:ranagms37@gmail.com',
+      'ADR;TYPE=WORK:;;Chennai;Tamil Nadu;;India',
+      'URL:https://www.linkedin.com/in/jack-rana',
+      'END:VCARD'
+    ].join('\r\n');
+    const blob = new Blob([vcard], { type: 'text/vcard;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = 'Jack_Bahadur_Rana.vcf';
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    showContactStatus('Contact card downloaded: Jack_Bahadur_Rana.vcf');
+  });
+}
+
+// Case study modal breakdown
+const CASE_DATA = {
+  'plant-setup': {
+    badge: 'Plant Launch',
+    title: 'New Plant HR & Admin Set-up',
+    sub: 'Maruthi Plastics & Packaging Chennai Pvt. Ltd.',
+    scope: 'Planned and executed end-to-end HR and administration readiness for a new manufacturing site from the ground up.',
+    actions: [
+      'Built initial manpower plan, hiring workflow, HR policies, and accessible standard operating procedures (SOPs).',
+      'Established site attendance capture, shift scheduling, and payroll input validation procedures.',
+      'Set up security deployment, housekeeping routines, 5S workplace standards, and fire & EHS safety protocols.',
+      'Coordinated vendor onboarding, facility procurement documentation (POs, Delivery Challans, GRN, Work Orders, RGP/NRGP), and site readiness.'
+    ],
+    outcome: 'Delivered launch-ready HR, payroll, security, housekeeping, 5S, and safety governance supporting multi-site operations.'
+  },
+  'hrone-rollout': {
+    badge: 'HRMS Transformation',
+    title: 'HRONE Payroll & HRMS Implementation',
+    sub: '300+ Employees · Multi-Site & Multi-Shift Payroll',
+    scope: 'Led HRONE Payroll HRMS deployment across locations to standardise branch-wise, shift-wise, and monthly payroll processing.',
+    actions: [
+      'Prepared and validated employee master data and migrated historical records cleanly into HRONE.',
+      'Configured salary structures, statutory components (PF, ESIC, P-Tax, TDS), leave rules, and shift schedules.',
+      'Integrated biometric attendance feeds and ran parallel payroll reconciliations using Advanced Excel & Power Query.',
+      'Conducted user training and drafted clear HR SOPs to ensure consistent payroll input discipline.'
+    ],
+    outcome: 'Standardised monthly payroll for 300+ employees with reliable reconciliations and zero non-compliance across internal and statutory audits.'
+  },
+  'safety-audits': {
+    badge: 'Safety & Governance',
+    title: 'Casual Labour Safety & Compliance Audits',
+    sub: 'Apollo Supply Chain · Dec 2026 – Present',
+    scope: 'Overseeing frontline casual labour deployment, worker safety readiness, and contractor statutory compliance governance.',
+    actions: [
+      'Manage daily casual labour requisitions, manpower deployment, and attendance discipline across operations.',
+      'Conduct structured safety inductions and training sessions for contract and casual workers.',
+      'Audit contractor statutory compliance documentation and shop-floor safety practices regularly.',
+      'Log audit findings and track corrective and preventive actions (CAPA) through to verified closure.'
+    ],
+    outcome: 'Strengthened frontline safety awareness and maintained audit-ready contractor statutory documentation across operations.'
+  },
+  'mba-research': {
+    badge: 'MBA Research Project',
+    title: 'Employee Job Satisfaction Level Analysis',
+    sub: 'University of Madras · Jun – Dec 2023',
+    scope: 'Conducted applied workforce research as part of the MBA in Human Resource Management (GPA 8.0) at the University of Madras, Chennai.',
+    actions: [
+      'Evaluated key drivers of employee job satisfaction, workplace engagement, and feedback responsiveness.',
+      'Analysed survey insights across workforce cohorts to surface practical retention and grievance-handling improvements.',
+      'Paired academic HR theory with practical shop-floor observations in manufacturing HR administration.'
+    ],
+    outcome: 'Delivered structured engagement analysis supporting employee lifecycle and feedback practices.'
+  }
+};
+
+const caseModal = document.getElementById('caseModal');
+const caseModalPanel = caseModal ? caseModal.querySelector('.modal-panel') : null;
+const caseModalClose = document.getElementById('caseModalClose');
+const caseModalBadge = document.getElementById('caseModalBadge');
+const caseModalTitle = document.getElementById('caseModalTitle');
+const caseModalSub = document.getElementById('caseModalSub');
+const caseModalScope = document.getElementById('caseModalScope');
+const caseModalActions = document.getElementById('caseModalActions');
+const caseModalOutcome = document.getElementById('caseModalOutcome');
+let lastFocusedTrigger = null;
+
+function openCaseModal(key, triggerEl) {
+  const data = CASE_DATA[key];
+  if (!data || !caseModal) return;
+  lastFocusedTrigger = triggerEl || document.activeElement;
+  caseModalBadge.textContent = data.badge;
+  caseModalTitle.textContent = data.title;
+  caseModalSub.textContent = data.sub;
+  caseModalScope.textContent = data.scope;
+  caseModalActions.replaceChildren(
+    ...data.actions.map(item => {
+      const li = document.createElement('li');
+      li.textContent = item;
+      return li;
+    })
+  );
+  caseModalOutcome.textContent = data.outcome;
+  caseModal.classList.add('open');
+  caseModal.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+  if (caseModalClose) caseModalClose.focus();
+}
+
+function closeCaseModal() {
+  if (!caseModal || !caseModal.classList.contains('open')) return;
+  caseModal.classList.remove('open');
+  caseModal.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+  if (lastFocusedTrigger && typeof lastFocusedTrigger.focus === 'function') {
+    lastFocusedTrigger.focus();
+  }
+}
+
+document.querySelectorAll('.case-trigger').forEach(btn => {
+  btn.addEventListener('click', () => openCaseModal(btn.dataset.case, btn));
+});
+if (caseModalClose) {
+  caseModalClose.addEventListener('click', closeCaseModal);
+}
+if (caseModal) {
+  caseModal.addEventListener('click', e => {
+    if (e.target === caseModal) closeCaseModal();
+  });
+}
+document.addEventListener('keydown', e => {
+  if (!caseModal || !caseModal.classList.contains('open')) return;
+  if (e.key === 'Escape') {
+    closeCaseModal();
+  } else if (e.key === 'Tab' && caseModalPanel) {
+    const focusables = caseModalPanel.querySelectorAll('button, [href], [tabindex]:not([tabindex="-1"])');
+    if (focusables.length === 1) {
+      e.preventDefault();
+      focusables[0].focus();
+    }
+  }
+});
 
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
